@@ -5,13 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kostenrechner — Exkursion Hallig Langeneß</title>
 <style>
-:root { --bg:#fff; --fg:#1a1a1a; --mut:#666; --line:#e0ded8; --card:#f7f6f2;
+:root { --bg:#fbfaf7; --fg:#1a1a1a; --mut:#666; --line:#e2ddd2; --card:#f4f1e9;
         --warn:#854f0b; --warnbg:#faeeda; --dang:#a32d2d; --dangbg:#fcebeb;
-        --ok:#0f6e56; --okbg:#e1f5ee; --c1:#7f77dd; --c2:#1d9e75; --grid:#e0ded8; }
+        --ok:#0f6e56; --okbg:#e1f5ee; --grid:#e2ddd2;
+        --c1:#185fa5; --c2:#639922;
+        --sea:#b5d4f4; --seaLine:#378add; --land:#c0dd97; --warft:#97c459; --built:#5f5e5a; }
 @media (prefers-color-scheme: dark) {
-:root { --bg:#1a1a19; --fg:#eceae4; --mut:#a3a099; --line:#3a3a37; --card:#242422;
+:root { --bg:#17181a; --fg:#eceae4; --mut:#a3a099; --line:#33353a; --card:#212327;
         --warn:#fac775; --warnbg:#412402; --dang:#f09595; --dangbg:#501313;
-        --ok:#9fe1cb; --okbg:#04342c; --c1:#afa9ec; --c2:#5dcaa5; --grid:#3a3a37; } }
+        --ok:#9fe1cb; --okbg:#04342c; --grid:#33353a;
+        --c1:#85b7eb; --c2:#97c459;
+        --sea:#0c447c; --seaLine:#378add; --land:#3b6d11; --warft:#639922; --built:#b4b2a9; } }
 * { box-sizing:border-box }
 body { margin:0 auto; padding:2rem 1.25rem; background:var(--bg); color:var(--fg);
        font:400 16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; max-width:860px }
@@ -29,7 +33,9 @@ p.sub { color:var(--mut); font-size:14px; margin:0 0 2rem }
 .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px }
 label.f { font-size:13px; color:var(--mut); display:block; margin-bottom:4px }
 label.f b { color:var(--fg); font-weight:500 }
-input[type=range] { width:100%; accent-color:#7f77dd }
+input[type=range] { width:100%; accent-color:var(--c1) }
+.band { margin:0 0 1.5rem; border-radius:8px; overflow:hidden }
+.band svg { display:block; width:100%; height:auto }
 .toggles { display:flex; gap:18px; flex-wrap:wrap; margin:1.5rem 0; font-size:13px; color:var(--mut) }
 .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin:1.5rem 0 }
 .card { background:var(--card); border-radius:8px; padding:1rem }
@@ -51,6 +57,23 @@ footer { margin-top:2.5rem; padding-top:1rem; border-top:.5px solid var(--line);
 </style>
 </head>
 <body>
+<div class="band">
+<svg viewBox="0 0 800 62" role="img" aria-label="Silhouette der Hallig Langeneß: flaches Land mit zwei Warften über dem Wattenmeer">
+<path d="M96 20 q5 -4 10 0" stroke="var(--mut)" stroke-width="1.2" fill="none" opacity=".5"/>
+<path d="M114 14 q5 -4 10 0" stroke="var(--mut)" stroke-width="1.2" fill="none" opacity=".38"/>
+<path d="M133 22 q5 -4 10 0" stroke="var(--mut)" stroke-width="1.2" fill="none" opacity=".45"/>
+<path d="M0 41 H188 q28 -11 58 0 H516 q30 -13 62 0 H800 V46 H0 Z" fill="var(--land)"/>
+<path d="M188 41 q28 -11 58 0 Z" fill="var(--warft)"/>
+<path d="M516 41 q30 -13 62 0 Z" fill="var(--warft)"/>
+<rect x="211" y="32" width="11" height="6" fill="var(--built)"/>
+<path d="M209 32 l7.5 -5 l7.5 5 Z" fill="var(--built)"/>
+<rect x="539" y="29" width="12" height="7" fill="var(--built)"/>
+<path d="M537 29 l8 -5.5 l8 5.5 Z" fill="var(--built)"/>
+<rect x="557" y="32" width="8" height="4" fill="var(--built)"/>
+<rect x="0" y="46" width="800" height="16" fill="var(--sea)"/>
+<path d="M40 52 q12 -3 24 0 t24 0 M330 57 q12 -3 24 0 t24 0 M620 51 q12 -3 24 0 t24 0 M180 58 q12 -3 24 0 t24 0 M470 53 q12 -3 24 0 t24 0" stroke="var(--seaLine)" stroke-width="1.2" fill="none" opacity=".45"/>
+</svg>
+</div>
 <h1>Kostenrechner — Exkursion Hallig Langeneß</h1>
 <p class="sub">Preisansätze aus <code>kostenformel.md</code>. Positionen mit Status
 <em>geschätzt</em> oder <em>offen</em> ersetzen, bevor eine Zahl in den Förderantrag geht.</p>
