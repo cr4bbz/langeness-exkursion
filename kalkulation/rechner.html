@@ -25,7 +25,7 @@ p.sub { color:var(--mut); font-size:14px; margin:0 0 2rem }
 .stepper button:hover { background:var(--card) }
 .stepper button:disabled { opacity:.35; cursor:not-allowed }
 .stepper .v { font-size:20px; font-weight:500; min-width:2ch; text-align:center }
-.stepper .n { font-size:13px; color:var(--mut) }
+.steps .n { font-size:13px; color:var(--mut); white-space:nowrap; margin-bottom:6px }
 .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px }
 label.f { font-size:13px; color:var(--mut); display:block; margin-bottom:4px }
 label.f b { color:var(--fg); font-weight:500 }
@@ -59,7 +59,7 @@ footer { margin-top:2.5rem; padding-top:1rem; border-top:.5px solid var(--line);
 <div><div class="n">Jugendliche</div><div class="stepper"><button data-t="S" data-d="-1" aria-label="Weniger Jugendliche">−</button><span class="v" id="vS">12</span><button data-t="S" data-d="1" aria-label="Mehr Jugendliche">+</button></div></div>
 <div><div class="n">Begleitpersonen</div><div class="stepper"><button data-t="B" data-d="-1" aria-label="Weniger Begleitpersonen">−</button><span class="v" id="vB">3</span><button data-t="B" data-d="1" aria-label="Mehr Begleitpersonen">+</button></div></div>
 <div><div class="n">Nächte</div><div class="stepper"><button data-t="N" data-d="-1" aria-label="Weniger Nächte">−</button><span class="v" id="vN">5</span><button data-t="N" data-d="1" aria-label="Mehr Nächte">+</button></div></div>
-<div><div class="n">Einzelzimmer für Begleitung</div><div class="stepper"><button data-t="EZ" data-d="-1" aria-label="Weniger Einzelzimmer für Begleitung">−</button><span class="v" id="vEZ">0</span><button data-t="EZ" data-d="1" aria-label="Mehr Einzelzimmer für Begleitung">+</button></div></div>
+<div><div class="n">Einzelzimmer Team</div><div class="stepper"><button data-t="EZ" data-d="-1" aria-label="Weniger Einzelzimmer für Begleitpersonen">−</button><span class="v" id="vEZ">0</span><button data-t="EZ" data-d="1" aria-label="Mehr Einzelzimmer für Begleitpersonen">+</button></div></div>
 </div>
 <div id="rRooms"></div>
 
