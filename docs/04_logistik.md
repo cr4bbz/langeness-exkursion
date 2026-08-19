@@ -244,6 +244,13 @@ Einschränkung: Ist das Team geschlechtergemischt zusammengesetzt und lässt sic
 nicht in einem Zimmer unterbringen, belegt eine Begleitperson eines der
 Einzelzimmer. Ein Einzelzimmer bleibt dann trotzdem frei.
 
+**Beanspruchen beide Einzelzimmer Begleitpersonen, ist die Reserve weg.** Dann
+lässt sich ein Einzelzimmerbedarf einer jugendlichen Person nur noch decken,
+indem ein Mehrbettzimmer einzeln belegt wird — Betten sind bei dieser
+Gruppengröße genug da, das kostet nichts extra. Der Fall gehört trotzdem vorab
+entschieden und nicht vor Ort. Durchspielen lässt er sich in
+`kalkulation/rechner.html`.
+
 Zwei Dinge gehören dazu ins Schutzkonzept (offener Punkt 28):
 
 - **Wer im Einzelzimmer schläft, ist nicht aus dem Blick.** Das Zimmer sollte

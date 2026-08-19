@@ -59,7 +59,9 @@ footer { margin-top:2.5rem; padding-top:1rem; border-top:.5px solid var(--line);
 <div><div class="n">Jugendliche</div><div class="stepper"><button data-t="S" data-d="-1" aria-label="Weniger Jugendliche">−</button><span class="v" id="vS">12</span><button data-t="S" data-d="1" aria-label="Mehr Jugendliche">+</button></div></div>
 <div><div class="n">Begleitpersonen</div><div class="stepper"><button data-t="B" data-d="-1" aria-label="Weniger Begleitpersonen">−</button><span class="v" id="vB">3</span><button data-t="B" data-d="1" aria-label="Mehr Begleitpersonen">+</button></div></div>
 <div><div class="n">Nächte</div><div class="stepper"><button data-t="N" data-d="-1" aria-label="Weniger Nächte">−</button><span class="v" id="vN">5</span><button data-t="N" data-d="1" aria-label="Mehr Nächte">+</button></div></div>
+<div><div class="n">Einzelzimmer für Begleitung</div><div class="stepper"><button data-t="EZ" data-d="-1" aria-label="Weniger Einzelzimmer für Begleitung">−</button><span class="v" id="vEZ">0</span><button data-t="EZ" data-d="1" aria-label="Mehr Einzelzimmer für Begleitung">+</button></div></div>
 </div>
+<div id="rRooms"></div>
 
 <div class="cards">
 <div class="card"><div class="lab">Gesamt inkl. Puffer</div><div class="val" id="rTot">–</div></div>
@@ -115,8 +117,23 @@ Bus, Gruppenpreis Wattführung, Versicherung. Quellen in
 (function(){
 var E=function(i){return document.getElementById(i)};
 var eur=function(n){return Math.round(n).toLocaleString('de-DE')+' €'};
-var st={S:12,B:3,N:5};
-var LIM={S:[4,26],B:[1,8],N:[1,12]};
+var st={S:12,B:3,N:5,EZ:0};
+function lim(k){
+  if(k==='EZ') return [0, Math.min(2,st.B)];
+  return {S:[4,26],B:[3,8],N:[1,12]}[k];
+}
+
+function rooms(){
+  var multi=[4,5,6,6,8], ez=st.EZ, freeSingles=2-ez, adultsLeft=st.B-ez, used=[], room=null;
+  if(adultsLeft>0){
+    for(var i=0;i<multi.length;i++){ if(multi[i]>=adultsLeft){ room=multi[i]; multi.splice(i,1); break; } }
+  }
+  if(ez>0) used.push(ez+'× Einzelzimmer');
+  if(room) used.push('1× '+room+'er-Zimmer für '+(adultsLeft===1?'1 Begleitperson':adultsLeft+' Begleitpersonen'));
+  var cap=multi.reduce(function(a,b){return a+b},0)+freeSingles;
+  return {ez:ez, freeSingles:freeSingles, adultsLeft:adultsLeft, room:room,
+          used:used.join(' + ')||'keins', capacity:cap, multiLeft:multi, fits:cap>=st.S};
+}
 
 function calc(S,B,N,o){
   var P=S+B, minBel=o.neben?10:18, M=Math.max(P,minBel), t=o.ust?22:24;
@@ -152,10 +169,8 @@ function opts(){
 }
 function warnings(r){
   var out=[],S=st.S,B=st.B;
-  if(B<3) out.push(['dang','Bei '+B+' Begleitperson'+(B>1?'en':'')+' lässt sich der Wattgang nicht führen — die Teilnahme ist freiwillig, es müssen zwei Gruppen gleichzeitig betreut werden.']);
   if(B>0 && S/B>6) out.push(['warn','Betreuungsschlüssel 1 : '+(S/B).toFixed(1)+' — für eine Übernachtungsfahrt auf einer Hallig knapp. Siehe offener Punkt 11.']);
   if(r.P>31) out.push(['dang','Das Seminarhaus hat nur 31 Betten.']);
-  if(B>=2 && r.P<=31) out.push(['ok','Zimmer: die '+B+' Erwachsenen teilen sich ein Mehrbettzimmer — beide Einzelzimmer bleiben als Reserve für Jugendliche frei, die eines brauchen.']);
   if(r.M>r.P) out.push(['warn','Mindestbelegung '+r.minBel+' greift: ihr zahlt für '+(r.M-r.P)+' leere Bett'+(r.M-r.P>1?'en':'')+'.']);
   if(r.P>=20) out.push(['ok','Fährgruppentarif ab 20 Personen erreicht.']);
   if(r.P<6) out.push(['warn','Unter 6 Personen entfällt die Bahn-Gruppenermäßigung.']);
@@ -197,9 +212,24 @@ function chart(o){
   return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto" role="img" aria-label="Gesamtkosten und Kosten je Jugendlichem in Abhängigkeit von der Zahl der Jugendlichen">'+g+'</svg>';
 }
 
+function roomBlock(){
+  var q=rooms(), m=[];
+  if(q.freeSingles>0){
+    m.push(['ok','Zimmer: '+q.used+'. <b>'+q.freeSingles+' Einzelzimmer bleib'+(q.freeSingles>1?'en':'t')+' als Reserve</b> für Jugendliche, die eines brauchen. Für die '+st.S+' Jugendlichen bleiben '+q.capacity+' Betten.']);
+  } else {
+    m.push(['warn','Zimmer: '+q.used+'. <b>Kein Einzelzimmer mehr als Reserve.</b> Braucht eine jugendliche Person ein eigenes Zimmer, geht das nur, wenn eine Begleitperson ihr Veto zurücknimmt oder ein Mehrbettzimmer einzeln belegt wird. Für die '+st.S+' Jugendlichen bleiben '+q.capacity+' Betten.']);
+  }
+  if(!q.fits) m.push(['dang','Die verbleibenden '+q.capacity+' Betten reichen für '+st.S+' Jugendliche nicht.']);
+  if(q.multiLeft.length) m.push(['ok','Für die Jugendlichen frei: '+q.multiLeft.map(function(x){return x+'er'}).join(', ')+(q.freeSingles>0?' und '+q.freeSingles+'× Einzel':'')+'. Geschlechtertrennung prüfen — das Modell rechnet sie nicht mit.']);
+  return m.map(function(x){return '<div class="msg m-'+x[0]+'">'+x[1]+'</div>'}).join('');
+}
+
 function draw(){
+  if(st.EZ>Math.min(2,st.B)) st.EZ=Math.min(2,st.B);
   var o=opts(), r=calc(st.S,st.B,st.N,o);
   E('vS').textContent=st.S; E('vB').textContent=st.B; E('vN').textContent=st.N;
+  E('vEZ').textContent=st.EZ;
+  E('rRooms').innerHTML=roomBlock();
   E('oV').textContent=o.v; E('oR').textContent=o.r; E('oT').textContent=o.t;
   E('oF').textContent=o.f; E('oW').textContent=o.w; E('oI').textContent=o.i;
   E('rTot').textContent=eur(r.tot);
@@ -216,14 +246,14 @@ function draw(){
   E('mB').textContent='+ '+eur(calc(st.S,st.B+1,st.N,o).tot-r.tot);
   E('mN').textContent='+ '+eur(calc(st.S,st.B,st.N+1,o).tot-r.tot);
   document.querySelectorAll('.stepper button').forEach(function(b){
-    var k=b.dataset.t, d=+b.dataset.d, n=st[k]+d;
-    b.disabled = n<LIM[k][0] || n>LIM[k][1];
+    var k=b.dataset.t, d=+b.dataset.d, n=st[k]+d, L=lim(k);
+    b.disabled = n<L[0] || n>L[1];
   });
 }
 document.querySelectorAll('.stepper button').forEach(function(b){
   b.addEventListener('click',function(){
-    var k=b.dataset.t, n=st[k]+(+b.dataset.d);
-    if(n>=LIM[k][0]&&n<=LIM[k][1]){ st[k]=n; draw(); }
+    var k=b.dataset.t, n=st[k]+(+b.dataset.d), L=lim(k);
+    if(n>=L[0]&&n<=L[1]){ st[k]=n; draw(); }
   });
 });
 ['iV','iR','iT','iF','iW','iI','iUst','iNeben','iPausch']
