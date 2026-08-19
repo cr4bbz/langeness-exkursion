@@ -17,7 +17,16 @@ Die Gangway-Schule ist Ergänzungsschule in freier Trägerschaft. Damit greifen
 
 Randnotiz: Nach § 37 Abs. 3 S. 4 HmbSG wird die Schulpflicht an einer
 Ergänzungsschule nur erfüllt, wenn dies zuvor aus wichtigem Grund gestattet
-wurde. → Prüfen, ob die Fahrt von den jeweiligen Einzelgestattungen gedeckt ist.
+wurde. **Praxisstand:** Die Jugendlichen erfüllen an der Schule ihre
+Schulpflicht, und die Schule hat mit Bildungsangeboten erfahrungsgemäß keine
+Schwierigkeiten. Der Punkt bleibt formal notiert, ist aber kein Risiko.
+
+> Das ist zugleich das Argument in der **Umsatzsteuerfrage**: Wenn die
+> Schulpflicht hier erfüllt wird, ist die Gruppe eine solche „der schulischen
+> Bildung" im Sinne der Ermäßigung des Seminarhauses — unabhängig davon, dass
+> die Fahrt selbst ein freiwilliges Angebot ist. Die Freiwilligkeit betrifft die
+> Teilnahme an der Fahrt, nicht den Charakter der Einrichtung. Kein Widerspruch
+> zu Abschnitt 3. → offener Punkt 39
 
 ## 2. Was stattdessen gilt
 

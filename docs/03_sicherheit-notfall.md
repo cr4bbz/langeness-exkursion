@@ -23,8 +23,23 @@
 
 | Gefahr | Maßnahme |
 | --- | --- |
-| Watt / auflaufendes Wasser | Betreten **nur mit fachkundiger Führung**, Gezeitenkalender liegt aus, feste Umkehrzeit. Die eine gebuchte Wattwanderung ist der einzige Wattgang — eigene Führung ist hier ausgeschlossen |
-| Erkundung der Hallig in eigener Führung | Zulässig, weil sie auf der Hallig bleibt. Voraussetzung: Ortskenntnis im Team, Kenntnis der Sperr- und Brutzonen, feste Route und Rückkehrzeit, Gezeitenkalender auch hier dabei — siehe offener Punkt 38 |
+| Watt / auflaufendes Wasser | Betreten **nur mit fachkundiger Führung**, kurze Strecke, Gezeitenkalender liegt aus, feste Umkehrzeit. Die eine gebuchte Wattwanderung ist der einzige Wattgang |
+| Erkundung der Hallig in eigener Führung | Zulässig, weil sie auf der Hallig bleibt. Ortskenntnis der Leitung ist gegeben; aktuelle Sperr- und Brutzonen beim Hausteam abfragen. Feste Route und Rückkehrzeit |
+
+### Die Wattwanderung ist freiwillig
+
+Auch innerhalb der Fahrt ist die Teilnahme am Wattgang **freiwillig**. Wer nicht
+mitgeht, bleibt am Haus — und wird dort **beaufsichtigt, auch wenn es nur eine
+einzige Person ist**.
+
+Das ist keine Kulanz, sondern eine Anforderung an die Teamgröße: Während der
+Wattführung müssen **zwei Gruppen gleichzeitig** betreut werden. Rechnerisch
+heißt das mindestens zwei Begleitpersonen, realistisch drei — eine bleibt am
+Haus, zwei gehen mit, damit auch im Watt eine Person frei ist, wenn jemand
+umkehren muss.
+
+Das gehört in den Dienstplan (offener Punkt 37) und in den Betreuungsschlüssel
+(offener Punkt 11) — es ist der Tag, der die Untergrenze setzt.
 | Deich, Priele, Kanten | Begehungsregeln vorab, Schuhwerk in Packliste |
 | **Unbewachte Badestelle 400 m vom Haus** | Baden nur als angekündigter Programmpunkt, nie in der Freizeit; Aufsicht am Wasser namentlich zugewiesen; Zeitfenster ca. 2 h vor bis 2 h nach Hochwasser; Schwimmerlaubnis aus der Einverständniserklärung liegt vor Ort vor |
 | Fahrräder | Zustandskontrolle bei Übernahme am Anleger, Helmregelung, Streckenfreigabe. Die 7 km zwischen Anleger und Haus werden **immer geschlossen** gefahren, mit Begleitperson vorn und hinten |

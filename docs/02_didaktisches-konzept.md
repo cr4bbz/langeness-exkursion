@@ -66,18 +66,17 @@ Alles andere liegt auf der Hallig selbst und ist in eigener Führung vertretbar:
 Salzwiese, Vogelbeobachtung vom Aussichtsturm im Osten, Warften, Halligkirche,
 Spülsaum, Deichkante.
 
-### Bedingung 2: Ortskenntnis im Team
+### Bedingung 2: Ortskenntnis im Team — vorhanden
 
-Eigene Führung setzt voraus, dass jemand die Hallig kennt — Wege, Sperrzonen im
-Nationalpark, Brutgebiete, wo man im Frühjahr nicht langgeht. Zwei Wege dorthin:
+Die Exkursionsleitung war mit der Universität auf Langeneß und begeht das
+norddeutsche Wattenmeer jährlich. Damit ist die Voraussetzung für die eigene
+Führung über die Hallig erfüllt; der Punkt ist erledigt.
 
-- Vorabbesichtigung durch die Leitung
-- **Ausführliche Einweisung durch das Hausteam am Anreiseabend.** Die Station
-  gibt ohnehin eine Einführung, und ihr Team macht Brutvogelkartierung und
-  Spülsaum-Monitoring im Auftrag des Nationalparkamtes. Es weiß genau, wo man
-  wann nicht hingeht.
-
-→ offener Punkt 38
+Bleibt eine Kleinigkeit, die auch bei Ortskenntnis sinnvoll ist: **die aktuellen
+Sperr- und Brutzonen** beim Hausteam am Anreiseabend abfragen. Die Station macht
+Brutvogelkartierung und Spülsaum-Monitoring im Auftrag des Nationalparkamtes und
+weiß, was sich seit dem letzten Besuch verschoben hat. Das kostet nichts und
+ersetzt keine Ortskenntnis — es aktualisiert sie.
 
 ### Programmdichte
 
