@@ -15,6 +15,7 @@ Damit nichts zweimal verhandelt wird.
 | Wattwanderung | **Kurze Strecke, Teilnahme freiwillig.** Für Nicht-Teilnehmende wird Aufsicht am Haus gestellt, auch bei einer einzigen Person. | Julian, 19.08.2026 |
 | Ortskenntnis (vormals Punkt 38) | **Erledigt.** Die Leitung war mit der Universität auf Langeneß und begeht das norddeutsche Wattenmeer jährlich. Rest: aktuelle Sperr- und Brutzonen beim Hausteam abfragen. | Julian, 19.08.2026 |
 | Gruppengröße | **Unter 18 Personen** insgesamt; alle Teilnehmenden **unter 26 Jahren**. | Julian, 19.08.2026 |
+| Zimmerbelegung | Erwachsene teilen sich, soweit planbar, ein Zimmer — damit bleibt ein **Einzelzimmer für eine jugendliche Person**, die eines braucht. | Julian, 19.08.2026 |
 
 ## Blockiert alles Weitere
 
@@ -51,7 +52,7 @@ Ohne 1–5 ist kein Kostenplan und damit kein Förderantrag möglich.
 | 25 | Endreinigungspflichten, Zeitpunkt und Verfahren der Zimmerabnahme, Kaution, Übergabeprotokoll | Julian | offen |
 | 26 | Gepäck-, Lebensmittel- und Personentransport zur Peterswarft: Kapazität, Kosten, Buchung | Julian | offen |
 | 27 | Fahrradverleih Kiosk Rixwarf: Gruppenreservierung, Saisonbeginn (Ostern), Gruppenpreis, **Helme** | Julian | offen |
-| 28 | Zimmerbelegung gegen Schutzkonzept prüfen — es gibt nur zwei Einzelzimmer | Träger | offen |
+| 28 | Zimmerbelegung im Schutzkonzept regeln: Erwachsene teilen bewusst, damit ein Einzelzimmer für eine jugendliche Person frei bleibt. Dazu: Lage des Zimmers, Abendkontakt, vertrauliche Zuteilung vorab | Träger | offen |
 | 29 | Wer trägt die Kosten eines witterungsbedingt verlängerten Aufenthalts, und bis zu welcher Höhe darf die Leitung vor Ort ohne Rückfrage entscheiden? | Träger | offen |
 | 33 | **Ist ein Bezug des Hauses vor 18:30 möglich?** Hängt vom Gruppenwechsel ab und entscheidet über die Anreisevariante | Julian | offen |
 | 34 | Kassenführung auf der Fahrt: wer führt die Barkasse **einschließlich Gruppenkasse**, wo verwahrt, wie werden Belege gesichert | Träger | offen |

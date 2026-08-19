@@ -138,7 +138,7 @@ function warnings(S,B,r){
   if(B<3) out.push(['dang','Bei '+B+' Begleitperson'+(B>1?'en':'')+' lässt sich der Wattgang nicht führen — Teilnahme ist freiwillig, es müssen zwei Gruppen gleichzeitig betreut werden.']);
   if(B>0 && S/B>6) out.push(['warn','Betreuungsschlüssel 1 : '+(S/B).toFixed(1)+' — für eine Übernachtungsfahrt auf einer Hallig knapp. Siehe offener Punkt 11.']);
   if(r.P>31) out.push(['dang','Das Seminarhaus hat nur 31 Betten.']);
-  if(B>2) out.push(['warn','Nur zwei Einzelzimmer — '+(B-2)+' Erwachsene teilen sich ein Zimmer. Gegen das Schutzkonzept prüfen (Punkt 28).']);
+  if(B>=2) out.push(['ok','Zimmer: '+B+' Erwachsene teilen sich ein Mehrbettzimmer — beide Einzelzimmer bleiben als Reserve für Jugendliche frei, die eines brauchen.']);
   if(r.M>r.P) out.push(['warn','Mindestbelegung '+r.minBel+' greift: ihr zahlt für '+(r.M-r.P)+' leere Bett'+(r.M-r.P>1?'en':'')+'.']);
   if(r.P>=20) out.push(['ok','Fährgruppentarif ab 20 Personen erreicht.']);
   if(r.P<6) out.push(['warn','Unter 6 Personen entfällt die Bahn-Gruppenermäßigung.']);

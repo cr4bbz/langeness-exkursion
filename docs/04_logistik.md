@@ -218,8 +218,39 @@ Mehrbettzimmer ist ein eigenes Bad angeschlossen.
 - Bettwäsche mitbringen oder für 5 EUR leihen. **Schlafsäcke sind nicht
   erlaubt.** Handtücher mitbringen — keine Ausleihe.
 
-> Nur **zwei Einzelzimmer**. Bei mehr als zwei Begleitpersonen teilen sich
-> Erwachsene ein Zimmer. Gegen das Schutzkonzept prüfen (offener Punkt 28).
+### Zimmerbelegung
+
+Bestand: **2 × 1, 1 × 4, 1 × 5, 2 × 6, 1 × 8** Betten, jedes Mehrbettzimmer mit
+eigenem Bad. Bei einer Gruppe unter 18 Personen bleiben also mehrere Zimmer
+ungenutzt — die Belegung ist frei planbar, nicht erzwungen.
+
+**Planungsregel: Die Erwachsenen teilen sich bewusst ein Zimmer.** Damit steht
+mindestens ein **Einzelzimmer für eine jugendliche Person zur Verfügung, die
+eines braucht.** Gründe dafür gibt es genug und sie müssen nicht begründet
+werden: gesundheitliche Lage, Schlaf, Geschlechtsidentität, schlechte
+Erfahrungen mit Mehrbettzimmern, schlicht das Bedürfnis nach einem Rückzugsort.
+
+Beispiel für 12 Jugendliche und 3 Begleitpersonen:
+
+| Zimmer | Belegung |
+| --- | --- |
+| 1 × 4 | die drei Begleitpersonen, ein Bett frei |
+| 1 × 6 | Jugendliche, Gruppe A |
+| 1 × 5 | Jugendliche, Gruppe B |
+| 1 × 1 | **Reserve** — jugendliche Person mit Einzelzimmerbedarf |
+| 1 × 1 | frei, zweite Reserve |
+
+Einschränkung: Ist das Team geschlechtergemischt zusammengesetzt und lässt sich
+nicht in einem Zimmer unterbringen, belegt eine Begleitperson eines der
+Einzelzimmer. Ein Einzelzimmer bleibt dann trotzdem frei.
+
+Zwei Dinge gehören dazu ins Schutzkonzept (offener Punkt 28):
+
+- **Wer im Einzelzimmer schläft, ist nicht aus dem Blick.** Das Zimmer sollte
+  nicht am entlegensten Ende liegen, und der Abendkontakt muss geregelt sein.
+- **Die Zuteilung erfolgt vorab**, nicht vor Ort durch Aushandeln. Grundlage
+  sind die Rückläufe aus `vorlagen/gesundheitsbogen.md` und, wo nötig, ein
+  vertrauliches Gespräch. Niemand muss vor der Gruppe erklären, warum.
 
 ### Was der Tagessatz abdeckt
 

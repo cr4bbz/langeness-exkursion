@@ -145,6 +145,12 @@ Bogen, der drei Monate alt ist, hilft im Notfall nicht.
 - `[AUFBEWAHRUNG_VORFALL]` mit dem Träger und dessen Versicherung abstimmen.
 - Rückgabeweg festlegen: verschlossener Umschlag an die Leitung, nicht per
   E-Mail. Der Weg gehört ins Infoblatt.
+- **Die Zimmerbelegung wird aus diesen Rückläufen geplant**, vorab und
+  vertraulich. Ein Einzelzimmer ist reserviert für eine jugendliche Person, die
+  eines braucht (`docs/04_logistik.md`, Zimmerbelegung). Der Grund gehört nicht
+  in die Gruppe und muss nicht genannt werden — die Frage in Abschnitt 2
+  („etwas, das wir wissen sollten") ist bewusst offen formuliert, damit so
+  etwas dort Platz hat.
 - **Offener Punkt 16 (§ 43 IfSG):** Sobald geklärt ist, ob und in welchem
   Umfang kochende Jugendliche belehrt werden müssen, kommt hier ein Block zu
   Tätigkeitsverboten bei ansteckenden Erkrankungen hinzu — samt Pflicht, akute
