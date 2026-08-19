@@ -12,7 +12,7 @@
 | Team | [ANZAHL_BEGLEITUNG] Begleitpersonen, Qualifikation [QUALIFIKATION] |
 | Dauer | [ANZAHL_NAECHTE] Nächte |
 | Zeitraum | [ZEITRAUM] |
-| Unterkunft | Wattenschutzstation Peterswarft (Selbstverpflegung) |
+| Unterkunft | Nationalpark-Seminarhaus Peterswarf, Schutzstation Wattenmeer (31 Betten, Selbstverpflegung, 7 km vom Fähranleger) |
 | Anreise | RE 6 Hamburg-Altona → Bredstedt → Bus 195 → Schlüttsiel → Fähre (ca. 5,5–6 h) |
 
 ## Kurzbegründung

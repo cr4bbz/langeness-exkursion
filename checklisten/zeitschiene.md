@@ -28,7 +28,11 @@ Rechtsvorgaben — außer wo eine Norm genannt ist.
 
 - Einverständniserklärungen und Gesundheitsbögen vollständig zurück
 - Elternabend durchgeführt
-- Fahrkarten und Fähre gebucht
+- Fahrkarten und Fähre gebucht — **Rückreise umbuchbar**
+- Zubringerbus Linie 195 als Gruppe angemeldet (08000 467100)
+- Gepäck-, Lebensmittel- und Personentransport zur Peterswarft gebucht
+- Fahrräder beim Kiosk Rixwarf reserviert (04684 2829624), Helmfrage geklärt
+- Wunschprogramm mit dem Hausteam abgestimmt, Bargeldbedarf ermittelt
 - Erste-Hilfe-Nachweis im Team vorhanden
 
 ## T minus 2 Wochen
@@ -40,9 +44,19 @@ Rechtsvorgaben — außer wo eine Norm genannt ist.
 
 ## T minus 3 Tage
 
-- Wetterlage und Tiden prüfen
-- Einkauf bzw. Vorbestellung Verpflegung
+- Wetterlage und Tiden prüfen — auch für den **Rückreisetag**
+- Einkauf bzw. Vorbestellung Verpflegung, **inklusive Reserve für zwei
+  zusätzliche Tage**
+- Bargeld für das Bildungsangebot der Station abheben — auf der Hallig gibt es
+  keinen Geldautomaten
 - Kontaktliste an alle Begleitpersonen
+
+## Letzter voller Tag auf der Hallig
+
+- Nachmittag und Abend: **Reinigung und Packen** — die Zimmerabnahme am
+  Abreisemorgen setzt abnahmefähige Sauberkeit voraus
+- Erst danach Abschlussabend
+- Rückgaben vorbereiten, Restmüll, Reste für das Mittagessen am Abreisetag
 
 ## Nach der Rückkehr
 

@@ -27,16 +27,61 @@ Ausdrücklich **keine** Prüfungsvorbereitung (Begründung:
 Feldtagebuch · Transekt-Poster · Foto-Bestimmungsreihe · Kurzvortrag am
 letzten Abend · Audio-Protokoll
 
+## Was das Haus mitbringt
+
+Im Seminarhaus stehen ein **Klassensatz Binokulare**, Labormaterial, Aquarien,
+Hälterbecken, Bestimmungsliteratur sowie ein Seminarraum mit Whiteboard und
+Dokumentenkamera bereit. Das trägt den Methodenteil weitgehend: Eigene Funde
+lassen sich vor Ort bestimmen und dokumentieren, Ergebnisse am letzten Abend
+präsentieren.
+
+Das Hausteam bietet zusätzlich ein buchbares Bildungsprogramm an — Wattführung,
+Salzwiesenführung, Vogelkundeführung, kulturgeschichtliche Führung, Vortrag,
+Rollenspiel zur Wattenmeerpolitik.
+
+### Die Spannung, die daraus entsteht
+
+Das Programm der Station ist ein **geführtes Paket**. Unser Leitprinzip ist das
+Gegenteil: nicht Wissen empfangen, sondern eine eigene Frage stellen. Ein
+vollständig durchgebuchtes Führungspaket würde den propädeutischen Kern
+aushebeln — die Jugendlichen wären wieder Publikum.
+
+**Auflösung: Führungen als Auslöser, nicht als Programm.**
+
+| Phase | Rolle der Station |
+| --- | --- |
+| Tag 1–2 | Führungen dicht setzen — sie erzeugen Beobachtungsanlässe und Vokabular |
+| Übergang | Leitfragen aus dem Beobachteten entwickeln, Methoden wählen |
+| Tag 3–4 | Eigene Erhebung. Das Hausteam als Ansprechpartner, nicht als Programm |
+| letzter Abend | Präsentation der Produkte |
+
+Das Wunschprogramm ist der Station **frühzeitig vorab** mitzuteilen. Diese
+Aufteilung gehört ausdrücklich in die Absprache — sonst kommt das
+Standardpaket.
+
 ## Zeitliche Struktur eines Tages
 
 | Zeit | Block |
 | --- | --- |
 | 08:30 | Frühstück (Küchendienst) |
-| 09:30 | Feldblock I |
+| 09:30 | Block I |
 | 13:00 | Mittag, Pause |
-| 15:00 | Feldblock II oder Auswertung |
+| 15:00 | Block II |
 | 18:00 | Abendessen, Tagesabschluss |
 | ab 22:00 | Nachtruhe |
 
-**Offen:** Gezeiten und Fährfahrplan determinieren die Feldblöcke. Erst nach
-Terminfestlegung ausplanbar.
+Das ist ein Raster, kein Plan. Drei Dinge verschieben es:
+
+- **Die Gezeiten wandern täglich um rund 50 Minuten.** Watt- und
+  Salzwiesenarbeit gehen zu Niedrigwasser, Vogelbeobachtung zu Hochwasser. Die
+  Blöcke tauschen im Verlauf der Fahrt die Plätze.
+- **Küchendienst ist echte Arbeit** — es gibt keine Spülmaschine. Er gehört als
+  Block eingeplant, nicht nebenbei.
+- **Der letzte volle Nachmittag ist Putz- und Packblock**, kein Programmblock
+  (`docs/04_logistik.md`, Ablauf Abreisetag).
+
+Bei Landunter oder Sturm wird auf Innenformate umgestellt — Bestimmungsarbeit
+am Binokular, Vortrag, Rollenspiel, Auswertung. Das ist kein Ausfall, sondern
+ein anderer Tag. Verfahren: `docs/03_sicherheit-notfall.md`.
+
+**Offen:** Konkreter Gezeitenkalender. Erst nach Terminfestlegung ausplanbar.

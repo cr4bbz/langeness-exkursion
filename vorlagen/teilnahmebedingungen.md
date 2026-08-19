@@ -140,8 +140,24 @@ Sicherheitslage. Fähr- und Bahnverkehr können witterungsbedingt ausfallen.
 - Programmänderungen aus Sicherheitsgründen bleiben vorbehalten. Über einen
   Abbruch entscheidet die Exkursionsleitung nach den in
   `docs/03_sicherheit-notfall.md` festgelegten Kriterien.
-- Verschiebt sich die Rückreise witterungsbedingt, informieren wir Sie
-  unverzüglich. Rechnen Sie am Rückreisetag mit dieser Möglichkeit.
+### Verzögerte Rückreise
+
+Wir fahren auf eine Hallig. Bei Sturm stellt die Reederei den Fährverkehr ein,
+und nach einem Landunter können die Wege auf der Hallig mehrere Tage
+unpassierbar bleiben. **Es ist deshalb möglich, dass sich die Rückreise um
+einen oder mehrere Tage verschiebt.** Bitte richten Sie sich darauf ein.
+
+- Wir informieren Sie in diesem Fall **aktiv und unverzüglich** — Sie müssen
+  nicht nachfragen.
+- Unterkunft und Verpflegung für die Verlängerung organisiert und trägt der
+  Veranstalter. Auf Sie kommen dadurch **keine Kosten** zu.
+- Wir führen eine Verpflegungsreserve mit. Bitte geben Sie
+  Dauermedikation im Gesundheitsbogen so an, dass eine Reserve von drei Tagen
+  eingeplant werden kann.
+- Ein Anspruch auf Rückreise zu einem bestimmten Zeitpunkt besteht nicht.
+
+Das Haus steht auf einer Warft und ist bei Landunter nicht gefährdet. Eine
+Gefahr für die Gruppe entsteht daraus nicht — wohl aber eine Verzögerung.
 
 ## 8. Haftung
 

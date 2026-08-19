@@ -69,6 +69,10 @@ Panikattacken, starke Seekrankheit. Die Überfahrt dauert knapp zwei Stunden.
 | | | | |
 | | | | |
 
+> **Bitte geben Sie Dauermedikation für die Fahrtdauer plus drei Tage mit.**
+> Bei Sturm kann die Fähre ausfallen und sich die Rückreise verschieben. Auf
+> der Hallig gibt es keine Apotheke.
+
 **Notfallmedikament** (z. B. Asthmaspray, Adrenalin-Autoinjektor,
 Notfallset bei Allergie):
 

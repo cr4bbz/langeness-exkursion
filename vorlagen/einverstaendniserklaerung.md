@@ -68,7 +68,7 @@ lückenlose Beaufsichtigung bedeutet. Insbesondere gilt:
   des Watts und jeder Aufenthalt am Wasser außerhalb des Programms bedürfen der
   ausdrücklichen Zustimmung einer Begleitperson.
 
-## D. Wasser, Watt und Deich
+## D. Wasser, Watt, Deich und Fahrrad
 
 Bitte in jeder Zeile **ein** Kästchen ankreuzen. Ohne Kreuz gilt jeweils die
 einschränkende Variante.
@@ -78,10 +78,18 @@ einschränkende Variante.
 | Mein Kind kann sicher schwimmen. Abzeichen: `[ABZEICHEN]` | ☐ | ☐ |
 | Mein Kind darf unter Aufsicht an begleiteten Wasseraktivitäten teilnehmen. | ☐ | ☐ |
 | Mein Kind darf an der **fachkundig geführten** Wattwanderung teilnehmen. | ☐ | ☐ |
+| Mein Kind kann sicher Fahrrad fahren und darf auf der Hallig radfahren. | ☐ | ☐ |
 
 Das Watt wird ausschließlich mit fachkundiger Führung betreten. Eigenständiges
 Betreten von Watt, Prielen und Deichkanten ist untersagt — die
 Gefährdungsbeurteilung in `docs/03_sicherheit-notfall.md` beschreibt, warum.
+
+**Zum Fahrrad:** Zwischen Fähranleger und Unterkunft liegen 7 km; das Rad ist
+auf der Hallig unser Verkehrsmittel und Voraussetzung für einen Teil des
+Programms. Gefahren wird ausschließlich in geschlossener Gruppe mit
+Begleitpersonen an Anfang und Ende. Es gilt Helmpflicht;
+`[HELM_REGELUNG]`. Wer nicht sicher radfährt, kann trotzdem mitfahren — dann
+wird der Personentransport genutzt. Bitte kreuzen Sie ehrlich an.
 
 ## E. Ärztliche Behandlung im Notfall
 
@@ -128,8 +136,12 @@ Einverständnis; Veröffentlichung durch Teilnehmende ist untersagt.
 
 Ich/Wir bestätige/n, die **Teilnahmebedingungen** (`teilnahmebedingungen.md`)
 und das **Infoblatt** (`infoblatt-eltern.md`) erhalten und gelesen zu haben.
-Mir/Uns ist insbesondere bekannt, unter welchen Voraussetzungen ein Abbruch der
-Teilnahme in Betracht kommt und welche Folgen das hat.
+Mir/Uns ist insbesondere bekannt,
+
+- unter welchen Voraussetzungen ein Abbruch der Teilnahme in Betracht kommt und
+  welche Folgen das hat,
+- dass sich die **Rückreise witterungsbedingt um einen oder mehrere Tage
+  verschieben kann** und daraus keine Kosten für mich/uns entstehen.
 
 ## I. Unterschriften
 

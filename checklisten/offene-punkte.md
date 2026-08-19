@@ -26,6 +26,11 @@ Ohne 1–5 ist kein Kostenplan und damit kein Förderantrag möglich.
 | 10 | Erweiterte Führungszeugnisse aller Begleitpersonen (§ 72a SGB VIII) | Träger | offen |
 | 11 | Betreuungsschlüssel als Trägerbeschluss | Träger | offen |
 | 12 | Verfügbarkeit und Konditionen Peterswarft | Julian | offen |
+| 25 | Endreinigungspflichten, Zeitpunkt und Verfahren der Zimmerabnahme, Kaution, Übergabeprotokoll | Julian | offen |
+| 26 | Gepäck-, Lebensmittel- und Personentransport zur Peterswarft: Kapazität, Kosten, Buchung | Julian | offen |
+| 27 | Fahrradverleih Kiosk Rixwarf: Gruppenreservierung, Saisonbeginn (Ostern), Gruppenpreis, **Helme** | Julian | offen |
+| 28 | Zimmerbelegung gegen Schutzkonzept prüfen — es gibt nur zwei Einzelzimmer | Träger | offen |
+| 29 | Wer trägt die Kosten eines witterungsbedingt verlängerten Aufenthalts, und bis zu welcher Höhe darf die Leitung vor Ort ohne Rückfrage entscheiden? | Träger | offen |
 
 ## Vor Versand an Sorgeberechtigte
 
@@ -48,13 +53,28 @@ Ohne 1–5 ist kein Kostenplan und damit kein Förderantrag möglich.
 | 22 | Erreicht die Gruppe die 20-Personen-Schwelle für den Fährtarif? | offen |
 | 23 | Rufbus Linie 195 für die Gruppe vorab anmelden — Verfahren und Frist klären | offen |
 | 24 | Fahrplan 2027 abwarten: Ist die 10:00-Fähre ab Hamburg am selben Tag erreichbar? | offen |
+| 30 | Beförderungsbedingungen der W.D.R.: Erstattung und Storno bei witterungsbedingtem Ausfall — schriftlich einholen | offen |
+| 31 | Rückreisetickets umbuchbar oder flexibel buchen (Verzögerungsrisiko) | offen |
+| 32 | Wunschprogramm mit der Station abstimmen; Bargeldbedarf ermitteln — das Bildungsangebot wird vor Ort bar bezahlt | offen |
 
 ### Stand zu Punkt 21
 
 Geklärt (`docs/04_logistik.md`): Die Fähre fährt **nicht** tidenabhängig,
 sondern zu festen Zeiten, zweimal je Richtung und Tag. Der Sommerfahrplan gilt
-ab dem 27.03. Daraus folgt bereits, dass An- und Abreisetag keine vollen
-Programmtage sind und vier Nächte die realistische Untergrenze bilden.
+ab dem 27.03. Zusammen mit den **7 km zwischen Anleger und Haus** folgt daraus,
+dass An- und Abreisetag keine Programmtage sind und der Abreisevormittag von
+der Zimmerabnahme belegt ist.
+
+Empfehlung für Eckdatum 4: **fünf Nächte** — so rechnet auch die Schutzstation
+in ihrem eigenen Programmvorschlag.
 
 Offen bleibt der **Gezeitenkalender**, weil er einen konkreten Termin
 voraussetzt — also Eckdatum 5.
+
+### Stand zur Erstattungsfrage bei Landunter
+
+Beantwortet in `docs/03_sicherheit-notfall.md`: Nach Art. 18 der Verordnung
+(EU) Nr. 1177/2010 wird der **Fahrpreis erstattet**, auch bei Wetter.
+Unterbringung (Art. 17 Abs. 2) und Entschädigung (Art. 19) entfallen dagegen
+bei witterungsbedingtem Ausfall. Die Folgekosten trägt damit der Träger — daher
+die neuen Punkte 29, 30 und 31.
