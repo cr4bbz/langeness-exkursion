@@ -44,4 +44,17 @@ Ohne 1–5 ist kein Kostenplan und damit kein Förderantrag möglich.
 | --- | --- | --- |
 | 19 | Sind die Einzelgestattungen nach § 37 Abs. 3 S. 4 HmbSG von der Fahrt gedeckt? | offen |
 | 20 | Einordnung als Jugendbildungsmaßnahme § 11 SGB VIII → Zugang zu Landesmitteln | offen |
-| 21 | Fährfahrplan und Gezeiten im Zielzeitraum | offen |
+| 21 | Fährfahrplan und Gezeiten im Zielzeitraum | teilweise — siehe unten |
+| 22 | Erreicht die Gruppe die 20-Personen-Schwelle für den Fährtarif? | offen |
+| 23 | Rufbus Linie 195 für die Gruppe vorab anmelden — Verfahren und Frist klären | offen |
+| 24 | Fahrplan 2027 abwarten: Ist die 10:00-Fähre ab Hamburg am selben Tag erreichbar? | offen |
+
+### Stand zu Punkt 21
+
+Geklärt (`docs/04_logistik.md`): Die Fähre fährt **nicht** tidenabhängig,
+sondern zu festen Zeiten, zweimal je Richtung und Tag. Der Sommerfahrplan gilt
+ab dem 27.03. Daraus folgt bereits, dass An- und Abreisetag keine vollen
+Programmtage sind und vier Nächte die realistische Untergrenze bilden.
+
+Offen bleibt der **Gezeitenkalender**, weil er einen konkreten Termin
+voraussetzt — also Eckdatum 5.

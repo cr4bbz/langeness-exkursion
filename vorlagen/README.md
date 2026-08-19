@@ -14,9 +14,9 @@ Die Neufassungen entstehen hier, sobald die Eckdaten stehen.
 | Datei | Zweck | Status |
 | --- | --- | --- |
 | `infoblatt-eltern.md` | Information der Sorgeberechtigten | zu erstellen |
-| `einverstaendniserklaerung.md` | Tragender Rechtsakt: Aufsichtsübertragung, Notfallkontakt, Schwimmerlaubnis, Bildrechte, ärztliche Behandlung | zu erstellen |
-| `gesundheitsbogen.md` | Art. 9 DSGVO, gesondert, mit Löschfrist | zu erstellen |
-| `teilnahmebedingungen.md` | AGB-fest, gestufte Reaktion statt Automatismus | zu erstellen |
+| `einverstaendniserklaerung.md` | Tragender Rechtsakt: Aufsichtsübertragung, Notfallkontakt, Schwimmerlaubnis, Bildrechte, ärztliche Behandlung | **Entwurf** — Platzhalter offen, juristische Prüfung ausstehend |
+| `gesundheitsbogen.md` | Art. 9 DSGVO, gesondert, mit Löschfrist | **Entwurf** — § 43 IfSG-Block fehlt (Punkt 16) |
+| `teilnahmebedingungen.md` | AGB-fest, gestufte Reaktion statt Automatismus | **Entwurf** — Versicherungszeile gesperrt bis Punkte 6/7 |
 | `packliste.md` | inkl. Schuhwerk, Regenkleidung, Fernglas | zu erstellen |
 | `notfallkarte.md` | Kitteltaschenformat für Begleitpersonen | zu erstellen |
 | `ausschreibung-jugendliche.md` | Freiwilliges Angebot, Anmeldefrist, Auswahlkriterien | zu erstellen |

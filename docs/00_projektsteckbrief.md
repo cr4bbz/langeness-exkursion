@@ -13,7 +13,7 @@
 | Dauer | [ANZAHL_NAECHTE] Nächte |
 | Zeitraum | [ZEITRAUM] |
 | Unterkunft | Wattenschutzstation Peterswarft (Selbstverpflegung) |
-| Anreise | RB6 Hamburg-Altona → Bredstedt → Bus 195 → Schlüttsiel → Fähre (ca. 5,5–6 h) |
+| Anreise | RE 6 Hamburg-Altona → Bredstedt → Bus 195 → Schlüttsiel → Fähre (ca. 5,5–6 h) |
 
 ## Kurzbegründung
 
