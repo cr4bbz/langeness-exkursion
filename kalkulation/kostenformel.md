@@ -45,9 +45,10 @@ Die Gruppe bleibt **unter 18 Personen**, alle Teilnehmenden sind **jünger als
 | Bettwäsche, Leihe | 5,00 | Satz | **belegt** |
 | Fahrradmiete | 7,00 | Rad/Tag | **belegt** (Stand 2026) — Gruppenkondition offen |
 | Wattführung | 5,00 | Person | **geschätzt** — öffentlich 8,00 Erw. / 4,00 Kind; für Gruppen laut älterem BNE-Profilbogen 3,00–6,00 als Spende. Punkt 41 |
-| Bahn Hamburg–Bredstedt, hin und zurück | 30,00 | Person | **geschätzt** — Gruppen ab 6 Personen 50 % auf den SH-Tarif-Einzelpreis; Mechanik belegt, Betrag nicht |
-| Fähre Schlüttsiel–Langeneß, hin und zurück | 22,00 | Person | **offen** — Tarif 2027 liegt als PDF auf faehre.de. Punkt 42 |
-| Bus Linie 195, hin und zurück | 7,00 | Person | **offen** — Punkt 42 |
+| Bahn Hamburg–Bredstedt, hin und zurück | 30,00 | Person **ohne** D-Ticket | **geschätzt** — Gruppen ab 6 Personen 50 % auf den SH-Tarif-Einzelpreis; Mechanik belegt, Betrag nicht |
+| Fähre Schlüttsiel–Langeneß, hin und zurück | 18,20 | Person | **belegt** — Kinder 6–14: 9,10; Gruppentarif 15,10 erst ab 20 Personen |
+| Bus Linie 195, hin und zurück | 7,00 | Person **ohne** D-Ticket | **offen** — Punkt 42 |
+| Deutschlandticket | −37,00 | je Inhaber:in | **belegt** — deckt RE 6 und Bus 195 vollständig, **nicht** die Fähre |
 | Verpflegung, Selbstversorgung | 10,00 | Person/Tag | **geschätzt** |
 | Gruppenkasse | 4,00 | Jugendlicher | **gesetzt** |
 | Erste Hilfe, Material, Grillkohle | 150,00 | pauschal | **geschätzt** |
@@ -72,11 +73,14 @@ Versicherung        =  [OFFEN]
 GESAMT              =  Zwischensumme × 1,10   (10 % Puffer)
 ```
 
-Zusammengefasst:
+Zusammengefasst, mit `D` = Zahl der Personen mit Deutschlandticket:
 
 ```
-GESAMT ≈ 1,10 × [ 150 + 396×N + P×69 + P×N×17 + S×4 + Kurtaxe ]
+GESAMT ≈ 1,10 × [ 150 + 396×N + P×31 + (P−D)×37 + P×N×17 + S×4 + Kurtaxe ]
 ```
+
+`P×31` sind Fähre, Bettwäsche und Wattführung — die zahlen alle.
+`(P−D)×37` sind Bahn und Bus — die zahlt nur, wer kein Deutschlandticket hat.
 
 > **Diese Kurzform glättet fünf Effekte.** Für belastbare Zahlen
 > `rechner.html` im Browser öffnen — dort sind sie ausprogrammiert.
@@ -137,28 +141,26 @@ Kostenhebel, den ihr habt, deutlich stärker als die Gruppengröße.
 `N = 5` Nächte, Nebensaison-Kurtaxe, Bettwäsche für alle geliehen, alle gehen
 ins Watt. **Ohne Versicherung.**
 
+Aus `rechner.html`, `N = 5` Nächte, Nebensaison-Kurtaxe, Bettwäsche für alle
+geliehen, alle gehen ins Watt. **Ohne Versicherung.**
+
 | | S = 10, B = 3 | S = 12, B = 3 | S = 13, B = 4 |
 | --- | ---: | ---: | ---: |
 | Personen `P` | 13 | 15 | 17 |
 | Unterkunft (Block für 18) | 1.980 | 1.980 | 1.980 |
 | *davon leere Betten* | *550* | *330* | *110* |
-| Verpflegung | 650 | 750 | 850 |
-| Fahrräder | 455 | 525 | 595 |
-| Kurtaxe | 24 | 27 | 32 |
-| Bahn | 390 | 450 | 510 |
-| Fähre | 286 | 330 | 374 |
-| Bus | 91 | 105 | 119 |
-| Bettwäsche | 65 | 75 | 85 |
-| Wattführung | 65 | 75 | 85 |
-| Gruppenkasse | 40 | 48 | 52 |
-| Pauschalen | 150 | 150 | 150 |
-| **Zwischensumme** | **4.196** | **4.515** | **4.832** |
-| Puffer 10 % | 420 | 452 | 483 |
-| **Gesamt** | **≈ 4.616** | **≈ 4.967** | **≈ 5.315** |
-| **je Jugendlichem** | **462** | **414** | **409** |
+| **Gesamt, niemand mit D-Ticket** | **≈ 4.604** | **≈ 4.953** | **≈ 5.300** |
+| *je Jugendlichem* | *460* | *413* | *408* |
+| **Gesamt, alle mit D-Ticket** | **≈ 4.075** | **≈ 4.343** | **≈ 4.608** |
+| *je Jugendlichem* | *408* | *362* | *354* |
+| **Ersparnis durch D-Tickets** | **529** | **610** | **692** |
 
 Die Zahl für den Antrag ist **Gesamt**. Die Zahl, die im Gespräch überzeugt,
-ist **je Jugendlichem** — und sie fällt deutlich, je voller die Gruppe wird.
+ist **je Jugendlichem** — sie fällt, je voller die Gruppe wird und je mehr
+Deutschlandtickets vorhanden sind.
+
+Die Einzelpositionen zu jeder Kombination stehen im Rechner; sie hier zu
+duplizieren hieße nur, sie irgendwann veralten zu lassen.
 
 ## Der Ausweg, der keiner ist
 
@@ -171,6 +173,28 @@ Rixwarf hat von Ostern bis in die Herbstferien auf —, Landunter-Hauptsaison,
 und keine Ringelgänse. Für 330 EUR gibt man damit den Kern der Exkursion auf.
 
 **Empfehlung: Mindestbelegung akzeptieren, stattdessen die Gruppe füllen.**
+
+## Das Deutschlandticket — der größte Hebel
+
+Es gilt bundesweit im Nahverkehr und deckt damit **RE 6 und Bus 195
+vollständig**. Je Inhaber:in entfallen rund **37 EUR**. Bei 15 Personen sind
+das bis zu **610 EUR** — mehr als die Kosten für leere Betten.
+
+| Wer | Lage |
+| --- | --- |
+| Jugendliche mit Hauptwohnsitz Hamburg | bekommen das hvv-Deutschlandticket **kostenlos** von der Stadt |
+| Begleitpersonen mit hvv-ProfiTicket | Das ProfiTicket ist heute das hvv-Jobticket, also ein Deutschlandticket |
+| Alle auf der Fähre | **gilt nicht** — separates Fährticket, 18,20 EUR |
+
+**Nicht ungeprüft ansetzen.** Der kostenlose Anspruch setzt neben dem Hamburger
+Hauptwohnsitz den Besuch einer *staatlich genehmigten oder anerkannten* Schule
+voraus. Die Gangway-Schule ist Ergänzungsschule — angezeigt, nicht genehmigt.
+Das ist zu klären, bevor die Ersparnis in den Antrag geschrieben wird.
+→ offener Punkt 44
+
+Rechnet der Anspruch sich nicht: Ein Deutschlandticket im Abo kostet 63 EUR im
+Monat und ist monatlich kündbar. Für eine einzelne Fahrt lohnt sich das nicht —
+die Bahn im Gruppentarif liegt darunter.
 
 ## Zwei Posten, die überraschen
 

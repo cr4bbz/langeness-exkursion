@@ -66,6 +66,7 @@ footer { margin-top:2.5rem; padding-top:1rem; border-top:.5px solid var(--line);
 <div><div class="n">Begleitpersonen</div><div class="stepper"><button data-t="B" data-d="-1" aria-label="Weniger Begleitpersonen">−</button><span class="v" id="vB">3</span><button data-t="B" data-d="1" aria-label="Mehr Begleitpersonen">+</button></div></div>
 <div><div class="n">Nächte</div><div class="stepper"><button data-t="N" data-d="-1" aria-label="Weniger Nächte">−</button><span class="v" id="vN">5</span><button data-t="N" data-d="1" aria-label="Mehr Nächte">+</button></div></div>
 <div><div class="n">Einzelzimmer Team</div><div class="stepper"><button data-t="EZ" data-d="-1" aria-label="Weniger Einzelzimmer für Begleitpersonen">−</button><span class="v" id="vEZ">0</span><button data-t="EZ" data-d="1" aria-label="Mehr Einzelzimmer für Begleitpersonen">+</button></div></div>
+<div><div class="n">Mit Deutschlandticket</div><div class="stepper"><button data-t="DT" data-d="-1" aria-label="Weniger Personen mit Deutschlandticket">−</button><span class="v" id="vDT">0</span><button data-t="DT" data-d="1" aria-label="Mehr Personen mit Deutschlandticket">+</button></div></div>
 </div>
 <div id="rRooms"></div>
 
@@ -100,7 +101,7 @@ footer { margin-top:2.5rem; padding-top:1rem; border-top:.5px solid var(--line);
 <div><label class="f">Verpflegung €/Person/Tag <b id="oV">10</b></label><input type="range" id="iV" min="6" max="18" step="1" value="10"></div>
 <div><label class="f">Fahrrad €/Tag <b id="oR">7</b></label><input type="range" id="iR" min="0" max="10" step="1" value="7"></div>
 <div><label class="f">Bahn €/Person hin+zurück <b id="oT">30</b></label><input type="range" id="iT" min="10" max="70" step="2" value="30"></div>
-<div><label class="f">Fähre €/Person hin+zurück <b id="oF">22</b></label><input type="range" id="iF" min="8" max="45" step="1" value="22"></div>
+<div><label class="f">Fähre €/Person hin+zurück <b id="oF">18.2</b></label><input type="range" id="iF" min="8" max="30" step="0.1" value="18.2"></div>
 <div><label class="f">Wattführung €/Person <b id="oW">8</b></label><input type="range" id="iW" min="0" max="15" step="1" value="8"></div>
 <div><label class="f">Versicherung € pauschal <b id="oI">0</b></label><input type="range" id="iI" min="0" max="1500" step="50" value="0"></div>
 </div>
@@ -113,10 +114,17 @@ footer { margin-top:2.5rem; padding-top:1rem; border-top:.5px solid var(--line);
 <footer>
 Belegt: Tagessatz 22/24 €, Mindestbelegung 18 (März–Oktober) bzw. 10, Kurtaxe
 0,30/0,60 € Nebensaison, Bettwäsche 5 €, Fahrrad 7 €/Tag, Wattführung öffentlich
-8 € ab 15 Jahren, Edeka-Lieferung ab 100 € frei, Bahn-Gruppenrabatt ab 6 und
-Fährgruppentarif ab 20 Personen. Geschätzt: Bahn, Verpflegung. Offen: Fähre,
-Bus, Gruppenpreis Wattführung, Versicherung. Quellen in
-<code>docs/04_logistik.md</code>.
+8 € ab 15 Jahren, Edeka-Lieferung ab 100 € frei, Bahn-Gruppenrabatt ab 6,
+Fähre 18,20 € hin und zurück bzw. 15,10 € im Gruppentarif ab 20 Personen.
+Geschätzt: Bahn, Verpflegung. Offen: Bus, Gruppenpreis Wattführung,
+Versicherung. Quellen in <code>docs/04_logistik.md</code>.
+<br><br>
+<b style="font-weight:500">Deutschlandticket:</b> gilt bundesweit im
+Nahverkehr, also auf dem RE 6 <em>und</em> im Bus 195 — beide Posten entfallen
+für Inhaberinnen und Inhaber. <b style="font-weight:500">Auf der Fähre gilt es
+nicht</b>, das stellt die W.D.R. ausdrücklich klar. Schülerinnen und Schüler
+mit Hauptwohnsitz Hamburg erhalten es kostenlos; das frühere hvv-ProfiTicket
+ist heute ein Deutschlandticket und damit ebenfalls bundesweit gültig.
 <br><br>
 <b style="font-weight:500">Hintergrundbild:</b> Lege ein eigenes Foto als
 <code>hintergrund.jpg</code> neben diese Datei — es wird automatisch als
@@ -130,9 +138,10 @@ und Personenaufnahmen bräuchten eine Einwilligung nach § 22 KUG.
 (function(){
 var E=function(i){return document.getElementById(i)};
 var eur=function(n){return Math.round(n).toLocaleString('de-DE')+' €'};
-var st={S:12,B:3,N:5,EZ:0};
+var st={S:12,B:3,N:5,EZ:0,DT:0};
 function lim(k){
   if(k==='EZ') return [0, Math.min(2,st.B)];
+  if(k==='DT') return [0, st.S+st.B];
   return {S:[4,26],B:[3,8],N:[1,12]}[k];
 }
 
@@ -156,7 +165,8 @@ function calc(S,B,N,o){
   var fee=perOrder>=100?0:(perOrder<40?5.95:(perOrder<80?4.95:3.95));
   var bike=o.pausch?P*Math.ceil(N/7)*25:P*N*o.r;
   var bahn=P>=6?o.t:o.t*2;
-  var faehre=P>=20?o.f*0.85:o.f;
+  var zahler=Math.max(0,P-Math.min(o.dt,P));
+  var faehre=P>=20?15.10:o.f;
   var rows=[
     ['Unterkunft ('+M+' × '+N+' × '+t+' €)', M*N*t],
     ['Verpflegung', food],
@@ -164,9 +174,9 @@ function calc(S,B,N,o){
     ['Fahrräder', bike],
     ['Kurtaxe', (S*0.30+B*0.60)*N],
     ['Bettwäsche', P*5],
-    ['Bahn hin und zurück'+(P>=6?' (Gruppe ab 6)':' — kein Gruppenrabatt'), P*bahn],
-    ['Fähre hin und zurück'+(P>=20?' (Gruppentarif ab 20)':''), P*faehre],
-    ['Bus Linie 195', P*7],
+    ['Bahn hin und zurück — '+zahler+' zahlend'+(P>=6?', Gruppe ab 6':', kein Gruppenrabatt'), zahler*bahn],
+    ['Fähre hin und zurück'+(P>=20?' (Gruppentarif ab 20)':'')+' — Deutschlandticket gilt hier nicht', P*faehre],
+    ['Bus Linie 195 — '+zahler+' zahlend', zahler*7],
     ['Wattführung', P*o.w],
     ['Gruppenkasse', S*4],
     ['Pauschalen (Erste Hilfe, Material, Grillkohle)', 150],
@@ -178,7 +188,7 @@ function calc(S,B,N,o){
 function opts(){
   return {ust:E('iUst').checked,neben:E('iNeben').checked,pausch:E('iPausch').checked,
           v:+E('iV').value,r:+E('iR').value,t:+E('iT').value,
-          f:+E('iF').value,w:+E('iW').value,i:+E('iI').value};
+          f:+E('iF').value,w:+E('iW').value,i:+E('iI').value,dt:st.DT};
 }
 function warnings(r){
   var out=[],S=st.S,B=st.B;
@@ -187,6 +197,10 @@ function warnings(r){
   if(r.M>r.P) out.push(['warn','Mindestbelegung '+r.minBel+' greift: ihr zahlt für '+(r.M-r.P)+' leere Bett'+(r.M-r.P>1?'en':'')+'.']);
   if(r.P>=20) out.push(['ok','Fährgruppentarif ab 20 Personen erreicht.']);
   if(r.P<6) out.push(['warn','Unter 6 Personen entfällt die Bahn-Gruppenermäßigung.']);
+  var ohne=r.P-Math.min(st.DT,r.P);
+  if(st.DT===0) out.push(['warn','Noch niemand mit Deutschlandticket gerechnet. <b>Schülerinnen und Schüler mit Hauptwohnsitz Hamburg bekommen es kostenlos</b>, und das hvv-ProfiTicket ist heute ein Deutschlandticket — beides deckt RE 6 und Bus 195 vollständig. Prüfen und hochstellen: je Person rund '+eur(37)+'.']);
+  else if(ohne>0) out.push(['ok',ohne+' von '+r.P+' Personen zahlen Bahn und Bus. Jedes weitere Deutschlandticket spart rund '+eur(37)+'.']);
+  else out.push(['ok','Alle haben ein Deutschlandticket — Bahn und Bus kosten nichts. Die Fähre bleibt zu zahlen, dort gilt es nicht.']);
   return out.map(function(x){return '<div class="msg m-'+x[0]+'">'+x[1]+'</div>'}).join('');
 }
 
@@ -239,9 +253,10 @@ function roomBlock(){
 
 function draw(){
   if(st.EZ>Math.min(2,st.B)) st.EZ=Math.min(2,st.B);
+  if(st.DT>st.S+st.B) st.DT=st.S+st.B;
   var o=opts(), r=calc(st.S,st.B,st.N,o);
   E('vS').textContent=st.S; E('vB').textContent=st.B; E('vN').textContent=st.N;
-  E('vEZ').textContent=st.EZ;
+  E('vEZ').textContent=st.EZ; E('vDT').textContent=st.DT;
   E('rRooms').innerHTML=roomBlock();
   E('oV').textContent=o.v; E('oR').textContent=o.r; E('oT').textContent=o.t;
   E('oF').textContent=o.f; E('oW').textContent=o.w; E('oI').textContent=o.i;

@@ -123,7 +123,31 @@ Bredstedt (ca. 2:35–3:10) → Zubringerbus ab Bahnhofsvorplatz, Linie 195, ca.
 - Die DB-Reiseauskunft führt die W.D.R.-Schiffsfahrpläne mit; Durchbuchung
   inklusive Fähre ist möglich.
 - Gruppenbuchung Fähre über das Formular der W.D.R., Bestätigung nach 1–2
-  Werktagen. Gruppenpreise ab 20 Personen.
+  Werktagen. Fährpreis **18,20 EUR** hin und zurück für Erwachsene, 9,10 EUR
+  für Kinder von 6 bis 14; Gruppentarif 15,10 EUR erst ab 20 Personen.
+
+### Deutschlandticket — der größte Einzelhebel
+
+Das Deutschlandticket gilt bundesweit im gesamten Nahverkehr, also **sowohl auf
+dem RE 6 als auch im Bus 195**. Für Inhaberinnen und Inhaber entfallen damit
+beide Fahrtposten vollständig — rund **37 EUR je Person**.
+
+| | |
+| --- | --- |
+| Schülerinnen und Schüler mit **Hauptwohnsitz Hamburg** | erhalten das hvv-Deutschlandticket **kostenlos**, von der Einschulung bis zum Schulabschluss, die Stadt trägt die Kosten |
+| Begleitpersonen mit **hvv-ProfiTicket** | Das frühere ProfiTicket ist heute das hvv-Jobticket und damit ein Deutschlandticket — bundesweit gültig |
+| **Auf der Fähre gilt es nicht.** | Die W.D.R. stellt das ausdrücklich klar: „Das Deutschlandticket ist nicht für Fahrten auf den Fähren gültig." Separates Fährticket erforderlich |
+
+> **Aber nicht ungeprüft annehmen.** Der Anspruch auf das kostenlose Ticket
+> setzt neben dem Hamburger Hauptwohnsitz den Besuch einer *staatlich
+> genehmigten oder anerkannten* Schule voraus. Die Gangway-Schule ist
+> **Ergänzungsschule** — also angezeigt, nicht genehmigt. Ob die Jugendlichen
+> darunterfallen, ist damit gerade **nicht** selbstverständlich und muss
+> geklärt werden. → offener Punkt 44
+
+Korrektur zur Altfassung: Die Annahme, Schülerkarten deckten nur die Anreise
+zum Bahnhof ab, gilt so nicht mehr. Wer ein Deutschlandticket hat, fährt bis
+Schlüttsiel durch.
 - Alternative: Charter der MS Seeadler, kombinierbar mit einer
   Seetierfangfahrt — macht unabhängig vom Linienfahrplan.
 - Die **Lorenbahn ist für uns keine Option**: Sie darf aus

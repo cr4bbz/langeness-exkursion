@@ -61,7 +61,9 @@ Ohne 1–5 ist kein Kostenplan und damit kein Förderantrag möglich.
 | 39 | Umsatzsteuerbefreiung: schriftliche Bestätigung der Station einholen. Sachlage spricht dafür — die SuS erfüllen an der Schule ihre Schulpflicht, alle Teilnehmenden unter 26 Jahren | Julian | offen, gute Aussicht |
 | 40 | Wattführung terminieren — gegen die Tide, nicht gegen den Wochenplan | Julian | offen |
 | 41 | Preis der Wattführung für Gruppen schriftlich bestätigen lassen (Tel. 04684/216) | Julian | offen |
-| 42 | Fährtarif Schlüttsiel–Halligen 2027 und Bus-195-Tarif in die Kalkulation übernehmen | Julian | offen |
+| 42 | ~~Fährtarif~~ **erledigt**: 18,20 EUR hin und zurück, Kinder 6–14 9,10, Gruppe ab 20 15,10. Offen bleibt nur der **Bus-195-Tarif** | Julian | teilweise |
+| 44 | **Haben die Jugendlichen Anspruch auf das kostenlose hvv-Deutschlandticket?** Voraussetzung ist Hauptwohnsitz Hamburg **und** Besuch einer staatlich genehmigten oder anerkannten Schule — die Gangway-Schule ist Ergänzungsschule, also angezeigt. Klären bei bsb-sozialeleistungen@bsb.hamburg.de | Julian | offen, hoher Hebel |
+| 45 | Wie viele Begleitpersonen haben ein hvv-ProfiTicket bzw. Jobticket? Das ist heute ein Deutschlandticket und deckt RE 6 und Bus 195 | Julian | offen |
 | 43 | Gruppenanmeldung RE 6 bei DB Regio SH — auf der Marschbahn ist die Kapazität begrenzt | Julian | offen |
 | 35 | Edeka Ove Lück: Rechnung statt reiner Barzahlung — für den Verwendungsnachweis gegenüber dem Spender | Julian | offen |
 | 36 | Bettwäsche: Bedarf abfragen, gebündelt bei der Station anmelden (5 EUR je Satz) | Julian | offen |
