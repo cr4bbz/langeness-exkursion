@@ -2,16 +2,17 @@
 
 ## Terminfindung — kritischster Parameter
 
-Der Termin wird von drei Faktoren gleichzeitig bestimmt:
+Der Termin wird von vier Faktoren gleichzeitig bestimmt:
 
-1. **Fährfahrplan** — begrenzt auf zwei Verbindungen je Richtung und Tag
-2. **Gezeiten** — bestimmen, wann Feldarbeit im Watt möglich ist
-3. **Vogelzug und Vegetationsstand** — bestimmen, was es zu beobachten gibt
+1. **Fährfahrplan** — zwei Verbindungen je Richtung und Tag
+2. **Belegungszeiten des Hauses** — Bezug erst abends, Übergabe früh morgens
+3. **Gezeiten** — bestimmen, wann Feldarbeit im Watt möglich ist
+4. **Vogelzug und Vegetationsstand** — bestimmen, was es zu beobachten gibt
 
-Dazu tritt als vierter, oft unterschätzter Anker die **Entscheidungssitzung des
-Spenders** (Lions-Jahr: 1. Juli bis 30. Juni). Rückwärts vom Termin planen.
+Dazu tritt als fünfter Anker die **Entscheidungssitzung des Spenders**
+(Lions-Jahr: 1. Juli bis 30. Juni). Rückwärts vom Termin planen.
 
-### Fährfahrplan — der harte Rahmen
+### Fährfahrplan
 
 W.D.R. (Wyker Dampfschiffs-Reederei), MS Hilligenlei. Sommerfahrplan gültig
 **27.03. bis 01.11.**; die Zeiten für 2027 sind noch nicht veröffentlicht, das
@@ -24,60 +25,78 @@ Muster ist aber über Jahre stabil. Stand der Saison 2026:
 | Langeneß → Schlüttsiel | 07:15 | 08:00 | 09:35 |
 | Langeneß → Schlüttsiel | 15:15 | 16:00 | 17:35 |
 
-Zwei Verbindungen je Richtung und Tag. Die Abfahrtszeiten sind **fest, nicht
-tidenabhängig** — anders als vielfach angenommen. Vorbehalt: Änderungen wegen
-Witterung. Vor dem 27.03. und ab dem 01.11. gilt ein abweichender
-Winterfahrplan; im Januar liegt die Fähre in der Werft.
+Die Abfahrtszeiten sind **fest, nicht tidenabhängig**. Vorbehalt: Änderungen
+wegen Witterung. Vor dem 27.03. und ab dem 01.11. gilt ein Winterfahrplan; im
+Januar liegt die Fähre in der Werft.
+
+### Die Belegungszeiten des Hauses — der zweite harte Rahmen
+
+Wegen des Gruppenwechsels gilt bei der Schutzstation in der Regel:
+
+| | |
+| --- | --- |
+| **Bezug des Seminarhauses** | erst ab **18:30 Uhr** |
+| **Übergabe des Hauses** | spätestens **09:00 Uhr** |
+
+Das ist der Grund, warum die Station in ihrem eigenen Programmvorschlag den
+Anreisetag mit „Zimmer beziehen, Einführung, Abendessen" füllt: Sie rechnet mit
+der **Abendfähre**. Beides zusammen — Fahrplan und Hauszeiten — legt die
+An- und Abreise weitgehend fest.
 
 ### Die sieben Kilometer
 
-**Das Nationalpark-Seminarhaus liegt rund 7 km vom Fähranleger entfernt.** Das
-ist der Parameter, der die An- und Abreise bestimmt — nicht der Fahrplan allein.
-
-Daraus folgt die Fahrradlogistik: Die Räder werden **bei Ankunft am Anleger
-übernommen und bei Abreise dort zurückgegeben**. Sie sind kein Komfort, sondern
+Das Seminarhaus liegt rund **7 km vom Fähranleger** entfernt. Räder werden bei
+Ankunft am Anleger übernommen und bei Abreise dort zurückgegeben; sie sind
 Transportmittel und Programmvoraussetzung — die kulturgeschichtliche Führung
 dauert mit dem Rad 3,5 Stunden, zu Fuß bis zu 7,5 Stunden.
 
 | | |
 | --- | --- |
 | Verleih | Kiosk Rixwarf, direkt am Anleger, Tel. 04684 2829624 |
-| Preis | 7 EUR pro Rad und Tag (Stand 2026, unbestätigt für Gruppen) |
-| Saison | **Ostern bis Mitte Oktober** — bei einem Termin vor Ostern zu klären |
-| Reservierung | zwingend vorab; Kinderräder nur in geringer Zahl vorhanden |
+| Preis | 7 EUR pro Rad und Tag (Stand 2026, Gruppenkondition unbestätigt) |
+| Saison | **Ostern bis in die Herbstferien** — bei einem Termin vor Ostern zu klären |
+| Buchung | **in Gruppenstärke nach Voranmeldung möglich**; Kinderräder nur wenige |
 
-Gepäck fährt **nicht** mit den Rädern. Die Schutzstation bietet einen buchbaren
-**Gepäck-, Lebensmittel- und Personentransport** zur Peterswarf an. Für eine
-Gruppe mit Verpflegung für mehrere Tage ist das keine Option, sondern
-Voraussetzung.
+Persönliches Gepäck reist mit der Gruppe. Für Fälle, in denen das nicht geht —
+Abendankunft, große Mengen, Witterung — bietet die Station einen buchbaren
+**Gepäck-, Lebensmittel- und Personentransport** zur Peterswarf an.
+
+> Konsequenz für die Packliste: **Rucksack oder Seesack statt Rollkoffer.**
+> Sieben Kilometer Halligweg auf dem Rad vertragen kein Hartschalengepäck.
 
 ### Folge für die Dauer
 
-An- und Abreisetag sind **keine Programmtage**. Der Abreisevormittag ist es
-ebenfalls nicht, weil die Zimmerabnahme dort liegt (siehe unten). Nutzbar sind
-also: der Anreisenachmittag, `[ANZAHL_NAECHTE]` minus 1 volle Tage, sonst nichts.
+Nutzbar sind `[ANZAHL_NAECHTE]` minus 1 volle Tage, dazu ein Abreisevormittag
+ab 09:00 im Freien. Der Anreisetag entfällt bei Abendankunft ganz.
 
-Die Schutzstation legt ihrem eigenen Programmvorschlag **sechs Tage, also fünf
-Nächte** zugrunde: Tag 1 Ankunft und Einführung, Tag 2–5 Programm, Tag 6
-Abreise. Das deckt sich mit dieser Rechnung.
+Die Schutzstation legt ihrem Programmvorschlag **sechs Tage, also fünf Nächte**
+zugrunde: Tag 1 Ankunft und Einführung, Tag 2–5 Programm, Tag 6 Abreise.
 
 > **Empfehlung für Eckdatum 4: fünf Nächte.** Vier sind das Minimum, bei dem der
-> didaktische Vierschritt aus `docs/02_didaktisches-konzept.md` überhaupt
-> aufgeht. Zwei oder drei Nächte lohnen die Anreise nicht.
+> didaktische Vierschritt aus `docs/02_didaktisches-konzept.md` aufgeht.
 
-### Gezeiten — bestimmen die Feldblöcke, nicht die Fähre
+### Mindestbelegung — wirkt auf Eckdatum 1
 
-Niedrigwasser verschiebt sich täglich um rund **50 Minuten**. Über eine Fahrt
-von vier bis fünf Tagen wandert das Wattfenster damit um drei bis vier Stunden.
-Die Tagesstruktur kann folglich **nicht für alle Tage identisch** sein. Das
-Hausteam plant ohnehin tidenabhängig — Vogelbeobachtung zu Hochwasser,
-Salzwiese und Watt zu Niedrigwasser.
+**Von März bis Oktober beträgt die Mindestbelegung 18 Personen**, in der
+Nebensaison 10. Kleinere Gruppen zahlen den Satz für 18 trotzdem.
 
-Landunter-Risiko konzentriert sich auf die Sturmsaison September bis März. Ein
-Frühjahrstermin ab Ende März liegt außerhalb des Hauptrisikos, im
-Sommerfahrplan und in der Rastzeit von rund 15.000 Ringelgänsen im Umfeld des
-Hauses. Drei Argumente, dasselbe Fenster. Zum Restrisiko:
-`docs/03_sicherheit-notfall.md`, Abschnitt „Landunter und Rückreiseverzögerung".
+Zusammen mit dem **Fährgruppentarif ab 20 Personen** ergibt sich ein
+wirtschaftliches Fenster: Eine Gruppe von rund **18 bis 20 Personen
+einschließlich Begleitung** nutzt beide Schwellen. Darunter zahlt man für
+leere Betten, darüber steigen die Fahrtkosten linear. Das ist ein Argument für
+Eckdatum 1, kein Zwang — aber es gehört auf den Tisch, bevor die Zahl fällt.
+
+### Gezeiten
+
+Niedrigwasser verschiebt sich täglich um rund **50 Minuten**; über vier bis
+fünf Tage wandert das Wattfenster um drei bis vier Stunden. Die Tagesstruktur
+kann folglich nicht für alle Tage identisch sein. Das Hausteam plant ohnehin
+tidenabhängig — Vogelbeobachtung zu Hochwasser, Salzwiese und Watt zu
+Niedrigwasser.
+
+Landunter tritt laut Station „in der Regel nur im Herbst und Frühjahr" auf, bei
+stürmischen Westwindlagen ab etwa 1 m über MThw; das Seminarhaus ist dann
+kurzzeitig nicht erreichbar. Zum Umgang: `docs/03_sicherheit-notfall.md`.
 
 ## Anreise
 
@@ -89,70 +108,89 @@ Bredstedt (ca. 2:35–3:10) → Zubringerbus ab Bahnhofsvorplatz, Linie 195, ca.
 > (Verstärker RB 62), nicht „RB6".
 
 - **Die Fähre wartet die Ankunft des Busses ab; auf dem Rückweg wartet der Bus
-  auf die Fähre.** Das entschärft die Umstiegszeit in Schlüttsiel — nicht aber
-  die in Bredstedt.
-- Die Linie 195 fährt **nur zweimal täglich** und ist teilweise als **Rufbus**
-  ausgelegt. Der Bus bietet Raum für Gepäck. **Gruppen müssen sich grundsätzlich
-  vorab anmelden: 08000 467100.** Fällt der Bus aus, gibt es keine Alternative.
-- Die DB-Reiseauskunft führt die W.D.R.-Schiffsfahrpläne ab Schlüttsiel mit.
-  Durchbuchung inklusive Fähre ist damit möglich.
+  auf die Fähre.**
+- Linie 195 fährt **nur zweimal täglich**, teilweise als **Rufbus**, bietet aber
+  Raum für Gepäck. **Gruppen müssen sich vorab anmelden: 08000 467100.**
+- Die DB-Reiseauskunft führt die W.D.R.-Schiffsfahrpläne mit; Durchbuchung
+  inklusive Fähre ist möglich.
 - Gruppenbuchung Fähre über das Formular der W.D.R., Bestätigung nach 1–2
-  Werktagen. **Vergünstigte Gruppenpreise erst ab 20 Personen** — bei
-  `[ANZAHL_TN]` plus `[ANZAHL_BEGLEITUNG]` zu prüfen.
-- Alternative für Gruppen: Charter der MS Seeadler, kombinierbar mit einer
-  Seetierfangfahrt. Macht zeitlich unabhängig vom Linienfahrplan.
+  Werktagen. Gruppenpreise ab 20 Personen.
+- Alternative: Charter der MS Seeadler, kombinierbar mit einer
+  Seetierfangfahrt — macht unabhängig vom Linienfahrplan.
+- Die **Lorenbahn ist für uns keine Option**: Sie darf aus
+  Versicherungsgründen nur von Einheimischen benutzt werden, Mitfahrende
+  werden nicht mitgenommen.
 - **Verträge nur im Namen des Trägers zeichnen** (`docs/01_rechtsrahmen.md`,
   Abschnitt 2.7).
 
-### Ablauf Anreisetag — Zielvariante
+### Zwei Anreisevarianten — das ist eine echte Entscheidung
 
-Setzt die 10:00-Fähre voraus. Zeiten gerundet, mit Puffer zu unterlegen.
-
-| Zeit | Schritt |
-| --- | --- |
-| ~06:00 | Treffpunkt Hamburg-Altona, Abfahrt RE 6 |
-| ~09:15 | Bredstedt, Umstieg auf Linie 195 (vorangemeldet) |
-| ~09:40 | Schlüttsiel/Anleger |
-| 10:00 | Fähre ab |
-| 11:45 | Langeneß an; Gepäck auf den gebuchten Transport, Räder am Kiosk übernehmen |
-| ~12:15 | Abfahrt Richtung Peterswarft, 7 km |
-| ~13:15 | Ankunft, Zimmer beziehen, Einführung durch das Hausteam |
-| ab ~15:30 | erster kurzer Block: Orientierung, Beobachtungsaufträge |
-
-**Fallback 18:00-Fähre.** Ankunft 19:45. Sieben Kilometer mit einer
-Jugendgruppe auf Leihrädern im Dunkeln, entlang von Halligkanten, sind nicht
-vertretbar. Dann ist der **Personentransport zwingend zu buchen**, die Räder
-werden am Folgetag geholt, und die erste Mahlzeit muss vorbereitet oder
-mitgebracht sein. Der Anreisetag ist in dieser Variante vollständig verloren.
-
-### Ablauf Abreisetag
-
-Die 07:15-Fähre scheidet praktisch aus: Sie erzwingt Abfahrt von der Peterswarft
-gegen 05:45, im Dunkeln, nach einer Zimmerabnahme, die dann am Vorabend liegen
-müsste. **Es bleibt die 15:15-Fähre.**
+**Variante A — Abendfähre.** Der Normalfall, den auch die Station unterstellt.
 
 | Zeit | Schritt |
 | --- | --- |
-| Vortag nachmittags/abends | **Reinigung und Packen** — siehe unten |
-| ~08:30 | Frühstück, Küche und Speiseraum endreinigen |
-| ~09:30 | **Zimmerabnahme durch das Hausteam** |
-| ~10:30 | Abschlussrunde, Auswertung, Feedback |
-| ~12:00 | Mittagessen aus Resten, Restmüll und Rückgaben |
+| ~14:00 | Abfahrt Hamburg-Altona |
+| ~17:15 | Bredstedt, Umstieg Linie 195 |
+| 18:00 | Fähre ab Schlüttsiel |
+| 19:45 | Langeneß an — **Personentransport zwingend gebucht** |
+| ~20:15 | Peterswarft, Zimmer beziehen, Einführung, spätes Abendessen |
+
+Sieben Kilometer mit einer Jugendgruppe auf Leihrädern im Dunkeln, entlang von
+Halligkanten, sind **nicht vertretbar**. Räder werden am Folgetag geholt. Die
+erste Mahlzeit muss mitgebracht oder vorbestellt sein. Vorteil: entspannter
+Reisetag, keine Wartezeit. Nachteil: Der Anreisetag ist vollständig verloren.
+
+**Variante B — Morgenfähre mit Halligtag.** Nur sinnvoll, wenn man die
+Wartezeit als Programm begreift, nicht als Lücke.
+
+| Zeit | Schritt |
+| --- | --- |
+| ~06:00 | Abfahrt Hamburg-Altona |
+| ~09:15 | Bredstedt, Umstieg Linie 195 |
+| 10:00 | Fähre ab Schlüttsiel |
+| 11:45 | Langeneß an; Gepäck auf den Transport, Räder am Kiosk übernehmen |
+| 12:00–18:00 | **Tag auf der Hallig ohne Basis** — Ankommen, Orientierung, erste Beobachtungsaufträge, Radweg mit Zwischenstopps |
+| ~18:30 | Peterswarft, Bezug |
+
+Ehrlich abwägen: sechseinhalb Stunden im Freien nach einem Start um 06:00, ohne
+Rückzugsort, wetterabhängig, mit einer Gruppe, die sich noch nicht kennt. Das
+kann ein starker Auftakt sein oder ein Fehlstart. Die 18:30 sind zudem eine
+Regel, kein Gesetz — **bei der Buchung nach einem früheren Bezug fragen**; hängt
+davon ab, ob am selben Tag eine Gruppe abreist.
+
+→ offener Punkt 33.
+
+### Abreisetag
+
+Übergabe des Hauses **spätestens 09:00**, Fähre erst 15:15. Die 07:15-Fähre
+scheidet aus — sie erzwingt Abfahrt gegen 05:45 im Dunkeln.
+
+| Zeit | Schritt |
+| --- | --- |
+| Vortag | **Reinigung und Packen** — siehe unten |
+| ~07:30 | Frühstück, Küche und Bäder fertigstellen |
+| **09:00** | **Hausübergabe**; Gepäck auf den Transport zum Anleger |
+| 09:15–13:00 | Letzter Block im Freien, Abschlussrunde |
 | ~13:15 | Abfahrt Richtung Anleger, 7 km |
-| ~14:15 | Räder am Kiosk zurückgeben, Gepäck vom Transport übernehmen |
+| ~14:15 | Räder zurück am Kiosk, Gepäck übernehmen |
 | 15:15 | Fähre ab |
 | 17:35 | Schlüttsiel an, Bus wartet |
 | ~21:00 | Hamburg-Altona |
 
-**Reinigung gehört auf den Vortag.** Die Zimmerabnahme am Abreisemorgen setzt
-abnahmefähige Sauberkeit voraus; das lässt sich zwischen Frühstück und 09:30
-nicht mehr herstellen. Der Nachmittag und Abend des letzten vollen Tages ist
-daher **Putz- und Packblock**, kein Programmblock. Das kollidiert mit dem
-klassischen Abschlussabend — Lagerfeuer und Grillen also **nach** dem Putzen
-ansetzen, nicht statt dessen.
+Der Abreisevormittag ist also **nutzbar** — aber nur draußen, mit Gepäck
+unterwegs und ohne Rückzugsraum. Ein Schlechtwetterplan dafür gehört in die
+Vorbereitung.
 
-Zu klären mit der Schutzstation: Umfang der Endreinigungspflichten, Zeitpunkt
-und Verfahren der Abnahme, Übergabeprotokoll, Kaution.
+### Reinigung gehört auf den Vortag
+
+Die **Endreinigung übernimmt die Station und ist im Preis enthalten**.
+Vorausgesetzt wird aber eine **besenreine Übergabe einschließlich gereinigter
+Toiletten**. Das ist weniger als eine Vollreinigung — aber es muss um 09:00
+fertig sein, und zwischen Frühstück und Übergabe liegt zu wenig Zeit.
+
+Der Nachmittag und frühe Abend des letzten vollen Tages ist daher **Putz- und
+Packblock**, kein Programmblock. Der Abschlussabend am Schwenkgrill kommt
+**danach**, nicht statt dessen.
 
 ## Unterkunft
 
@@ -160,57 +198,89 @@ Nationalpark-Seminarhaus der Schutzstation Wattenmeer, Peterswarf 2, 25863
 Langeneß. **31 Betten**, Aufteilung 2×1, 1×4, 1×5, 2×6, 1×8. An jedes
 Mehrbettzimmer ist ein eigenes Bad angeschlossen.
 
-- Seminarraum mit digitalem Whiteboard und Dokumentenkamera
-- **Klassensatz Binokulare, Labormaterial, Aquarien, Hälterbecken,
-  Bestimmungsliteratur** — vor Ort vorhanden
-- Selbstversorgerküche mit zwei Backöfen, zwei Kühlschränken, großer Spüle;
-  **keine Geschirrspülmaschine**
-- Speiseraum mit Kaminzimmer, kleine Ausstellung zu Ringelgänsen und Salzwiese
+- Seminarraum mit digitalem Whiteboard und Dokumentenkamera, **kostenloses
+  WLAN**; Handyempfang und mobiles Internet auf der Hallig gut
+- **Klassensatz Binokulare**, Labormaterial, Aquarien, Hälterbecken,
+  Bestimmungsliteratur — vor Ort vorhanden
+- Selbstversorgerküche, zwei Backöfen, zwei Kühlschränke, **ausreichende
+  Kühlmöglichkeiten**; **keine Geschirrspülmaschine**
+- Speiseraum mit Kaminzimmer, Ausstellung zu Ringelgänsen und Salzwiese
+- **Schwenkgrill und Feuerstelle kostenlos**; Grillkohle wird nicht gestellt
+- Bettwäsche mitbringen oder für 5 EUR leihen. **Schlafsäcke sind nicht
+  erlaubt.** Handtücher mitbringen — keine Ausleihe.
 
 > Nur **zwei Einzelzimmer**. Bei mehr als zwei Begleitpersonen teilen sich
-> Erwachsene ein Zimmer. Das ist mit dem Schutzkonzept abzugleichen (offener
-> Punkt 17), bevor die Belegung steht.
+> Erwachsene ein Zimmer. Gegen das Schutzkonzept prüfen (offener Punkt 28).
 
 > Der Klassensatz Binokulare relativiert den Posten „Material Feldarbeit" im
 > Kostenplan erheblich. Vor der Kalkulation abfragen, was gestellt wird.
 
-Zu klären: Verfügbarkeit im Zielzeitraum, Stornobedingungen, Kaution,
-Übergabeprotokoll, Endreinigungspflichten.
-
-## Bildungsprogramm der Station
-
-Das Hausteam bietet ein individuell zusammenstellbares Paket für drinnen und
-draußen an — Wattführung, Salzwiesenführung, Vogelkundeführung,
-kulturgeschichtliche Führung, „Watt unter der Lupe", Vortrag, Rollenspiel zur
-Wattenmeerpolitik.
-
-- **Wunschprogramm frühzeitig vorab** mitteilen, Feinabstimmung nach Ankunft.
-- Das Bildungsangebot wird **gesondert abgerechnet, Bezahlung in der Regel vor
-  Ort in bar**. Auf der Hallig gibt es keinen Geldautomaten. Bargeld ist
-  mitzuführen und muss im Kostenplan als eigener Posten stehen.
-- Zur didaktischen Einordnung — geführtes Paket versus eigene Fragestellung —
-  siehe `docs/02_didaktisches-konzept.md`.
-
 ## Verpflegung
 
-Selbstverpflegung in Kochgruppen. Einkauf vor Abreise bzw. Vorbestellung;
-Einkaufsmöglichkeiten auf der Hallig sind begrenzt, und zwischen Haus und
-Anleger liegen 7 km. Lebensmittel gehen über den buchbaren Transport zur
-Peterswarft.
+Es gibt **keinen Lebensmittelladen auf der Hallig**. Die Versorgung läuft über
+den Lieferservice des **Edeka-Marktes Ove Lück in Niebüll**, geliefert wird
+**direkt zur Peterswarf**.
 
-- Keine Spülmaschine — Küchendienst ist echte Arbeit und gehört in die
-  Tagesstruktur, nicht in eine Randnotiz.
+| | |
+| --- | --- |
+| Liefertage Sommer | **Dienstag und Freitag** |
+| Liefertage Winter | Donnerstag |
+| Bestellschluss | Lieferung Di → Mo 10:00 · Lieferung Fr → Mi 10:00 · Winter: Mo 18:00 |
+| Bestellwege | `lueck-niebuell.edeka.shop` oder `bestellung@edeka-niebuell.de`, unter Angabe der Unterkunft |
+| Preise | Festlandpreise, komplettes Sortiment |
+| Lieferkosten | **ab 100 EUR kostenfrei**; darunter gestaffelt |
+| Zahlung | in der Regel **bar bei Lieferung** |
+
+**Das determiniert den Wochentag der Anreise.** Zwei Lieferungen pro Woche
+heißen: Der Einkauf muss auf den Liefertakt passen, nicht umgekehrt.
+
+Beispiel für fünf Nächte, Anreise Montagabend:
+
+| Tag | |
+| --- | --- |
+| Mo | Anreise. **Abendessen und Frühstück mitbringen** — vor der Abfahrt in Hamburg gekauft |
+| Mo 10:00 | Bestellschluss für die Dienstagslieferung — **also vor Reiseantritt bestellen** |
+| Di | Lieferung, deckt Di–Do |
+| Fr | Lieferung, deckt Fr–Sa |
+| Sa | Abreise, Mittagessen aus Resten |
+
+Weitere Quellen vor Ort: Hofladen auf der Honkenswarf (Milch, Sahne, Butter,
+Honig, Marmelade, Mai bis Oktober), Hoflädchen auf Hilligenley, Kiosk auf der
+Rixwarf in der Saison. Fleisch von Halligtieren über die Gaststätte Hilligenley.
+
+**Alternative zur Selbstverpflegung:** externes Catering über die Gaststätte
+Hilligenley, Anlieferung ins Seminarhaus möglich. Das ist der Ausweg, falls die
+Belehrungspflicht nach § 43 IfSG für kochende Jugendliche (offener Punkt 16)
+sich als unpraktikabel erweist.
+
+Weiteres:
+
+- Keine Spülmaschine — Küchendienst ist echte Arbeit und gehört als Block in
+  die Tagesstruktur.
 - Diäten und Unverträglichkeiten aus dem Gesundheitsbogen in den Speiseplan
-  überführen.
-- **Reserve für zwei zusätzliche Tage** einplanen, siehe
-  `docs/03_sicherheit-notfall.md`.
+  überführen, **bevor** bestellt wird.
+- **Reserve für zwei zusätzliche Tage**, siehe `docs/03_sicherheit-notfall.md`.
+- Die Bestellung sollte über eine **Rechnung** laufen, nicht nur bar gegen
+  Quittung — der Verwendungsnachweis gegenüber dem Spender braucht Belege
+  (`docs/05_finanzierung.md`). Mit dem Markt klären.
+
+## Bargeld
+
+Auf der Hallig gibt es **keinen Bankschalter und keinen Geldautomaten**. Bar zu
+zahlen sind voraussichtlich: das Bildungsangebot der Station, die
+Edeka-Lieferungen, der Fahrradverleih, Grillkohle, Kleinausgaben.
+
+Vor der Fahrt festlegen: Wer führt die Kasse, wo wird sie verwahrt, wie werden
+Belege gesichert. → offener Punkt 34.
 
 ## Quellen
 
 - Fährzeiten: [langeness.de/aktuelles/schiffsabfahrten](https://langeness.de/aktuelles/schiffsabfahrten)
-- Anreisekette, Wartezusage: [langeness.de — Anreise mit Bahn & Bus](https://langeness.de/halligurlaub/anreise/anreise-mit-bahn-bus)
-- 7 km, Gepäcktransport, Busanmeldung: [schutzstation-wattenmeer.de — Anreise](https://www.schutzstation-wattenmeer.de/seminarhaeuser/langeness/anreise/)
-- Haus, Ausstattung, Zimmer: [schutzstation-wattenmeer.de — Unterkunft](https://www.schutzstation-wattenmeer.de/seminarhaeuser/langeness/unterkunft/)
-- Programm, Barzahlung: [schutzstation-wattenmeer.de — Aktivitäten](https://www.schutzstation-wattenmeer.de/seminarhaeuser/langeness/aktivitaeten/) und [Programmvorschlag](https://www.schutzstation-wattenmeer.de/seminarhaeuser/langeness/aktivitaeten/programmvorschlag/)
-- Fahrradverleih: [hilligenley.de — Kiosk und Fahrradverleih](https://www.hilligenley.de/halligleben/kiosk-und-fahrradverleih)
-- Gruppen ab 20 Personen: [faehre.de — Gruppenbuchung](https://www.faehre.de/faehrverkehr/fahrkarten-kaufen/gruppenbuchung)
+- Anreisekette: [langeness.de — Anreise mit Bahn & Bus](https://langeness.de/halligurlaub/anreise/anreise-mit-bahn-bus)
+- Hauszeiten, Mindestbelegung, Reinigung, Packliste, Bargeld:
+  [schutzstation-wattenmeer.de — Wissenswertes](https://www.schutzstation-wattenmeer.de/seminarhaeuser/langeness/wissenswertes/)
+- 7 km, Transport, Busanmeldung: [Anreise](https://www.schutzstation-wattenmeer.de/seminarhaeuser/langeness/anreise/)
+- Haus und Ausstattung: [Unterkunft](https://www.schutzstation-wattenmeer.de/seminarhaeuser/langeness/unterkunft/)
+- Programm: [Programmvorschlag](https://www.schutzstation-wattenmeer.de/seminarhaeuser/langeness/aktivitaeten/programmvorschlag/)
+- Edeka-Lieferung, Bestellschluss: [langeness.de — Lebensmittelversorgung](https://langeness.de/halligurlaub/lebensmittelversorgung)
+- Lorenbahn nur für Einheimische: [halligen.de — Lebensmittel & Einkauf](https://halligen.de/halligwelt/urlaub-tagesbesuch/lebensmittel-einkauf)

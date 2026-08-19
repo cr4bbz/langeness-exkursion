@@ -16,6 +16,7 @@
 | --- | --- |
 | Watt / auflaufendes Wasser | Betreten nur mit fachkundiger Führung, Gezeitenkalender liegt aus, feste Umkehrzeit |
 | Deich, Priele, Kanten | Begehungsregeln vorab, Schuhwerk in Packliste |
+| **Unbewachte Badestelle 400 m vom Haus** | Baden nur als angekündigter Programmpunkt, nie in der Freizeit; Aufsicht am Wasser namentlich zugewiesen; Zeitfenster ca. 2 h vor bis 2 h nach Hochwasser; Schwimmerlaubnis aus der Einverständniserklärung liegt vor Ort vor |
 | Fahrräder | Zustandskontrolle bei Übernahme am Anleger, Helmregelung, Streckenfreigabe. Die 7 km zwischen Anleger und Haus werden **immer geschlossen** gefahren, mit Begleitperson vorn und hinten |
 | Fahrt bei Dunkelheit | Grundsätzlich nicht. Ist sie unvermeidbar, wird der Personentransport gebucht — siehe `docs/04_logistik.md`, Fallback 18:00-Fähre |
 | Wetterumschwung / Landunter | Abbruchkriterien vorab definiert, wer entscheidet — siehe unten |
@@ -100,13 +101,37 @@ nationale Durchsetzungsstelle ist das Eisenbahn-Bundesamt.
 > Das ist die gesetzliche Untergrenze. Die Allgemeinen Beförderungsbedingungen
 > der W.D.R. können günstiger sein, nicht ungünstiger. → offener Punkt 25.
 
+## Medizinische Versorgung vor Ort
+
+**Auf der Hallig gibt es keinen Arzt.** Die Erstversorgung leistet ein Netzwerk
+aus Krankenpflegern und besonders geschulten Halligbewohnern; die
+**Gemeindepflegestation liegt auf der Warft Hilligenley** — also am westlichen
+Ende, in der Nähe des Fähranlegers und rund **7 km vom Seminarhaus** entfernt.
+
+Daraus folgt:
+
+- Die Ersthelferin oder der Ersthelfer im Team ist nicht die erste Stufe von
+  mehreren, sondern **über eine längere Zeitspanne die einzige**. Die Ausstattung
+  muss dem entsprechen, nicht dem Standard eines Schulausflugs.
+- Der Weg zur Pflegestation ist eine Radstrecke, kein Gang. Ein Transportweg
+  ist vorab zu klären: Wer auf der Hallig kann im Bedarfsfall fahren?
+- Kontaktdaten der Pflegestation gehören in die Notfallmappe **und** auf die
+  Notfallkarte jeder Begleitperson.
+
+Positiv: Handyempfang und mobiles Internet sind auf der Hallig gut, im
+Seminarhaus gibt es WLAN. Die Erreichbarkeit nach außen ist kein Engpass.
+
 ## Notfallkette
 
-1. Erstversorgung durch Ersthelfer:in im Team — **benannt:** [NAME]
-2. 112; Rettung auf der Hallig braucht Zeit — Anfahrt/Verlegung vorab klären
-3. Information der Leitung des Trägers
-4. Information der Sorgeberechtigten
-5. Dokumentation im Vorfallprotokoll
+1. Erstversorgung durch Ersthelfer:in im Team — **benannt:** `[NAME]`
+2. Bei ernster Lage sofort **112**. Rettung auf der Hallig braucht Zeit;
+   Anfahrt und Verlegung — Rettungshubschrauber, Seenotrettung — vorab klären
+3. Parallel **Gemeindepflegestation Hilligenley** verständigen
+4. Das **Hausteam der Station einbeziehen** — es kennt die Wege, die Menschen
+   und die Verfahren auf der Hallig
+5. Information der Leitung des Trägers
+6. Information der Sorgeberechtigten
+7. Dokumentation im Vorfallprotokoll
 
 ## Mitzuführen
 

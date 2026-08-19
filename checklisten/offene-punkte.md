@@ -15,6 +15,15 @@ Antwort vorliegt.
 
 Ohne 1–5 ist kein Kostenplan und damit kein Förderantrag möglich.
 
+**Entscheidungshilfen, die inzwischen vorliegen** (Herleitung in
+`docs/04_logistik.md`):
+
+| Eckdatum | Befund |
+| --- | --- |
+| 1 Anzahl | Mindestbelegung des Hauses **18 Personen** (März–Oktober); Fährgruppentarif **ab 20**. Wirtschaftliches Fenster: 18–20 Personen inklusive Begleitung |
+| 4 Dauer | **Fünf Nächte** — entspricht dem Programmvorschlag der Station und dem, was der didaktische Vierschritt braucht |
+| 5 Zeitraum | **Ab Ende März**: Sommerfahrplan, außerhalb der Landunter-Hauptsaison, Rastzeit von rund 15.000 Ringelgänsen, Fahrradverleih ab Ostern geöffnet |
+
 ## Vor der Buchung zwingend
 
 | # | Punkt | Zuständig | Status |
@@ -31,6 +40,10 @@ Ohne 1–5 ist kein Kostenplan und damit kein Förderantrag möglich.
 | 27 | Fahrradverleih Kiosk Rixwarf: Gruppenreservierung, Saisonbeginn (Ostern), Gruppenpreis, **Helme** | Julian | offen |
 | 28 | Zimmerbelegung gegen Schutzkonzept prüfen — es gibt nur zwei Einzelzimmer | Träger | offen |
 | 29 | Wer trägt die Kosten eines witterungsbedingt verlängerten Aufenthalts, und bis zu welcher Höhe darf die Leitung vor Ort ohne Rückfrage entscheiden? | Träger | offen |
+| 33 | **Ist ein Bezug des Hauses vor 18:30 möglich?** Hängt vom Gruppenwechsel ab und entscheidet über die Anreisevariante | Julian | offen |
+| 34 | Kassenführung auf der Fahrt: wer führt die Barkasse, wo verwahrt, wie werden Belege gesichert | Träger | offen |
+| 35 | Edeka Ove Lück: Rechnung statt reiner Barzahlung — für den Verwendungsnachweis gegenüber dem Spender | Julian | offen |
+| 36 | Bettwäsche: Bedarf abfragen, gebündelt bei der Station anmelden (5 EUR je Satz) | Julian | offen |
 
 ## Vor Versand an Sorgeberechtigte
 

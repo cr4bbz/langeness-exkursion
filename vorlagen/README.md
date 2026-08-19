@@ -17,7 +17,7 @@ Die Neufassungen entstehen hier, sobald die Eckdaten stehen.
 | `einverstaendniserklaerung.md` | Tragender Rechtsakt: Aufsichtsübertragung, Notfallkontakt, Schwimmerlaubnis, Bildrechte, ärztliche Behandlung | **Entwurf** — Platzhalter offen, juristische Prüfung ausstehend |
 | `gesundheitsbogen.md` | Art. 9 DSGVO, gesondert, mit Löschfrist | **Entwurf** — § 43 IfSG-Block fehlt (Punkt 16) |
 | `teilnahmebedingungen.md` | AGB-fest, gestufte Reaktion statt Automatismus | **Entwurf** — Versicherungszeile gesperrt bis Punkte 6/7 |
-| `packliste.md` | inkl. Schuhwerk, Regenkleidung, Fernglas | zu erstellen |
+| `packliste.md` | inkl. Schuhwerk, Regenkleidung, Fernglas | **Entwurf** — Helmregelung offen (Punkt 27) |
 | `notfallkarte.md` | Kitteltaschenformat für Begleitpersonen | zu erstellen |
 | `ausschreibung-jugendliche.md` | Freiwilliges Angebot, Anmeldefrist, Auswahlkriterien | zu erstellen |
 

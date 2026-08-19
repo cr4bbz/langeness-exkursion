@@ -33,6 +33,7 @@ Rechtsvorgaben — außer wo eine Norm genannt ist.
 - Gepäck-, Lebensmittel- und Personentransport zur Peterswarft gebucht
 - Fahrräder beim Kiosk Rixwarf reserviert (04684 2829624), Helmfrage geklärt
 - Wunschprogramm mit dem Hausteam abgestimmt, Bargeldbedarf ermittelt
+- Bettwäschebedarf abgefragt und **gebündelt** bei der Station angemeldet
 - Erste-Hilfe-Nachweis im Team vorhanden
 
 ## T minus 2 Wochen
@@ -45,11 +46,16 @@ Rechtsvorgaben — außer wo eine Norm genannt ist.
 ## T minus 3 Tage
 
 - Wetterlage und Tiden prüfen — auch für den **Rückreisetag**
-- Einkauf bzw. Vorbestellung Verpflegung, **inklusive Reserve für zwei
-  zusätzliche Tage**
-- Bargeld für das Bildungsangebot der Station abheben — auf der Hallig gibt es
-  keinen Geldautomaten
-- Kontaktliste an alle Begleitpersonen
+- **Edeka-Bestellung Niebüll aufgeben.** Bestellschluss beachten: Lieferung
+  Dienstag → Montag 10:00, Lieferung Freitag → Mittwoch 10:00. Die erste
+  Bestellung liegt damit in der Regel **vor Reiseantritt**.
+- Verpflegung für den Anreiseabend und das erste Frühstück in Hamburg kaufen
+  und mitnehmen — die erste Lieferung kommt frühestens am Folgetag
+- Reserve für zwei zusätzliche Tage einplanen
+- Bargeld abheben: Bildungsangebot der Station, Edeka-Lieferungen,
+  Fahrradverleih, Grillkohle. **Auf der Hallig gibt es keinen Geldautomaten.**
+- Kontaktliste an alle Begleitpersonen, Gemeindepflegestation Hilligenley
+  eingeschlossen
 
 ## Letzter voller Tag auf der Hallig
 

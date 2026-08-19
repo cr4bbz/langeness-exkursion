@@ -77,12 +77,19 @@ einschränkende Variante.
 | --- | --- | --- |
 | Mein Kind kann sicher schwimmen. Abzeichen: `[ABZEICHEN]` | ☐ | ☐ |
 | Mein Kind darf unter Aufsicht an begleiteten Wasseraktivitäten teilnehmen. | ☐ | ☐ |
+| Mein Kind darf am **angekündigten, beaufsichtigten Badegang** teilnehmen. | ☐ | ☐ |
 | Mein Kind darf an der **fachkundig geführten** Wattwanderung teilnehmen. | ☐ | ☐ |
 | Mein Kind kann sicher Fahrrad fahren und darf auf der Hallig radfahren. | ☐ | ☐ |
 
 Das Watt wird ausschließlich mit fachkundiger Führung betreten. Eigenständiges
 Betreten von Watt, Prielen und Deichkanten ist untersagt — die
 Gefährdungsbeurteilung in `docs/03_sicherheit-notfall.md` beschreibt, warum.
+
+**Zum Baden:** Rund 400 Meter von der Unterkunft liegt eine **unbewachte**
+Badestelle. Gebadet wird ausschließlich als angekündigter Programmpunkt, in
+einem festen Zeitfenster um das Hochwasser, mit namentlich zugewiesener
+Aufsicht am Wasser. In der Freizeit ist das Baden untersagt — auch wenn die
+Stelle nah und die Versuchung groß ist.
 
 **Zum Fahrrad:** Zwischen Fähranleger und Unterkunft liegen 7 km; das Rad ist
 auf der Hallig unser Verkehrsmittel und Voraussetzung für einen Teil des
