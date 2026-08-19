@@ -4,6 +4,11 @@ Parametrisches Modell, solange Teilnehmenden- und Begleitzahl offen sind.
 Ersetzt den Kostenplan nicht — es liefert die Struktur, in die er einrastet,
 sobald die Eckdaten stehen.
 
+> **Zum Rechnen: [`rechner.html`](rechner.html) im Browser öffnen.** Regler für
+> `S`, `B`, `N` und alle Preisansätze, mit Positionsliste, Grenzkosten und
+> Warnungen zu Betreuungsschlüssel, Zimmerkapazität und Mindestbelegung. Keine
+> Abhängigkeiten, keine Internetverbindung nötig — Doppelklick genügt.
+
 > **Zum Status der Zahlen:** Jede Position ist mit `belegt`, `geschätzt` oder
 > `offen` gekennzeichnet. Nur `belegt` ist zitierfähig. Für den Förderantrag
 > müssen die `offen`-Positionen ersetzt sein — Punkte 41 bis 43.
@@ -72,6 +77,17 @@ Zusammengefasst:
 ```
 GESAMT ≈ 1,10 × [ 150 + 396×N + P×69 + P×N×17 + S×4 + Kurtaxe ]
 ```
+
+> **Diese Kurzform glättet fünf Effekte.** Für belastbare Zahlen
+> `rechner.html` im Browser öffnen — dort sind sie ausprogrammiert.
+>
+> | Geglättet | Tatsächlich |
+> | --- | --- |
+> | Unterkunft als `396 × N` | `max(P, Mindestbelegung) × N × Tagessatz`; Mindestbelegung 18 von März bis Oktober, sonst 10 |
+> | Wattführung 5,00 EUR | Öffentlich **8,00 EUR ab 15 Jahren**, 4,00 nur für 4- bis 14-Jährige. Die meisten Teilnehmenden zahlen den vollen Satz |
+> | Edeka-Lieferung kostenlos | Staffel: unter 40 EUR → 5,95 · unter 80 → 4,95 · unter 100 → 3,95 · ab 100 → frei, **je Lieferung** |
+> | Bahnpreis linear | Gruppenermäßigung erst **ab 6 Personen**; darunter voller Einzelpreis |
+> | `B` frei wählbar | `B` hängt an `S`. Der Wattgang ist freiwillig, also müssen zwei Gruppen gleichzeitig betreut werden — **B ≥ 3**. Jede weitere Begleitperson kostet fast so viel wie eine jugendliche Person und belegt zusätzlich eines der beiden Einzelzimmer |
 
 Drei Blöcke, drei Verhaltensweisen:
 
