@@ -30,6 +30,24 @@ Bindungen, dafür keine Zahlungshürde für die Jugendlichen.
   Entscheidung fällt in Clubversammlungen → Vorlauf von Wochen bis Monaten.
 - Clubs fördern **konkrete Posten**, nicht Betrieb. Einzeln beziffern.
 
+## Gruppenkasse statt Taschengeld
+
+Entschieden: kein individueller Beitrag der Jugendlichen, stattdessen eine
+kleine **Gruppenkasse aus Spendenmitteln** für ein gemeinsames Eis und
+Postkarten. Konsequent zur Grundentscheidung — eine Zahlungshürde durch die
+Hintertür wäre genau das, was die Spendenfinanzierung vermeiden soll.
+
+Zwei Bedingungen daraus:
+
+- Der Posten steht **als eigene Zeile im Kostenplan**, nicht in einem
+  Sammelposten. Eine Barkasse, die im Verwendungsnachweis nicht auftaucht, ist
+  der klassische Prüfungsanlass.
+- **Belege sammeln**, auch für Kleinbeträge. Zur Kassenführung insgesamt siehe
+  offener Punkt 34.
+
+Spendenrechtlich unbedenklich: Die Ausgabe kommt den Teilnehmenden der
+geförderten Maßnahme zugute und bleibt damit im Rahmen der Zweckbindung.
+
 ## Ergänzende Quellen (zu prüfen)
 
 Bezirkliche und Landesmittel für Jugendbildungsmaßnahmen nach § 11 SGB VIII.

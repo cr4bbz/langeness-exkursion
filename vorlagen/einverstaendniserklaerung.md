@@ -60,7 +60,10 @@ lückenlose Beaufsichtigung bedeutet. Insbesondere gilt:
 
 - **Nachtruhe** ab `[UHRZEIT_NACHTRUHE]`. Die Nachtaufsicht ist benannt und im
   Haus erreichbar.
-- **Freizeit in Kleingruppen** ist ab `[ALTER_KLEINGRUPPE]` Jahren möglich:
+- **Der Tag ist durchgehend beplant.** Unverplante Zeit gibt es vor allem
+  zwischen Abendessen und Nachtruhe.
+- **Freizeit in Kleingruppen** ist in diesen Randzeiten ab
+  `[ALTER_KLEINGRUPPE]` Jahren möglich:
   mindestens zu dritt, nach Abmeldung bei einer Begleitperson, innerhalb des
   vorab bekannt gegebenen Bewegungsradius, mit erreichbarem Mobiltelefon und zu
   einer festen Rückkehrzeit.

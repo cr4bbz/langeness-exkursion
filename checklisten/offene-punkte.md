@@ -3,6 +3,15 @@
 Blockierendes zuerst. Ein Punkt gilt als erledigt, wenn eine **schriftliche**
 Antwort vorliegt.
 
+## Entschieden
+
+Damit nichts zweimal verhandelt wird.
+
+| Frage | Entscheidung | Wer, wann |
+| --- | --- | --- |
+| Taschengeld | Kein individueller Beitrag. Stattdessen **Gruppenkasse aus Spendenmitteln** für ein gemeinsames Eis und Postkarten. Auf der Hallig gibt es kaum Gelegenheit, Geld auszugeben. | Julian, 19.08.2026 |
+| Programmdichte | **Jeder Tag wird durchgehend beplant**, entsprechend wenig unverplante Zeit. | Julian, 19.08.2026 |
+
 ## Blockiert alles Weitere
 
 | # | Punkt | Zuständig | Status |
@@ -41,7 +50,8 @@ Ohne 1–5 ist kein Kostenplan und damit kein Förderantrag möglich.
 | 28 | Zimmerbelegung gegen Schutzkonzept prüfen — es gibt nur zwei Einzelzimmer | Träger | offen |
 | 29 | Wer trägt die Kosten eines witterungsbedingt verlängerten Aufenthalts, und bis zu welcher Höhe darf die Leitung vor Ort ohne Rückfrage entscheiden? | Träger | offen |
 | 33 | **Ist ein Bezug des Hauses vor 18:30 möglich?** Hängt vom Gruppenwechsel ab und entscheidet über die Anreisevariante | Julian | offen |
-| 34 | Kassenführung auf der Fahrt: wer führt die Barkasse, wo verwahrt, wie werden Belege gesichert | Träger | offen |
+| 34 | Kassenführung auf der Fahrt: wer führt die Barkasse **einschließlich Gruppenkasse**, wo verwahrt, wie werden Belege gesichert | Träger | offen |
+| 37 | Dienstplan der Begleitpersonen: Wer hat wann Pause, wer hat Nachtaufsicht? Bei durchgehendem Programm sonst 24-Stunden-Präsenz für alle | Julian / Träger | offen |
 | 35 | Edeka Ove Lück: Rechnung statt reiner Barzahlung — für den Verwendungsnachweis gegenüber dem Spender | Julian | offen |
 | 36 | Bettwäsche: Bedarf abfragen, gebündelt bei der Station anmelden (5 EUR je Satz) | Julian | offen |
 

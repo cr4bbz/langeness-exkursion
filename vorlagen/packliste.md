@@ -52,8 +52,11 @@ du mitnimmst, musst du auf dieser Strecke selbst tragen können.
   die Rückreise verschieben, und auf der Hallig gibt es keine Apotheke. Was du
   regelmäßig nimmst, steht im Gesundheitsbogen.
 - Krankenversichertenkarte
-- Handy und Ladekabel — du brauchst es für die Freizeit in Kleingruppen
-- `[TASCHENGELD_HINWEIS]`
+- Handy und Ladekabel
+
+**Taschengeld brauchst du nicht.** Auf der Hallig gibt es fast nichts zu
+kaufen, und für ein gemeinsames Eis und Postkarten gibt es eine Gruppenkasse.
+Wenn du trotzdem etwas mitnehmen willst: wenig, und du passt selbst darauf auf.
 
 ## Fahrradhelm
 
@@ -84,11 +87,11 @@ gemeinsam bestellt und geliefert.
 
 - Bettwäsche-Leihe **vorab sammeln und gebündelt bei der Station anmelden**,
   nicht individuell vor Ort. Kostenpunkt gehört in den Kostenplan.
-- `[TASCHENGELD_HINWEIS]`: Die Fahrt ist für die Jugendlichen kostenfrei. Wenn
-  Taschengeld erwähnt wird, muss klar sein, dass es freiwillig ist und niemand
-  benachteiligt wird, der keins hat — sonst wird die Zugangsschwelle durch die
-  Hintertür wieder aufgebaut, die die Spendenfinanzierung abbauen soll.
-  Alternative: eine kleine Gruppenkasse für alle aus Spendenmitteln.
+- **Taschengeld ist entschieden:** kein individueller Beitrag, stattdessen eine
+  Gruppenkasse aus Spendenmitteln für Eis und Postkarten. Das hält die
+  Zugangsschwelle unten, die die Spendenfinanzierung gerade abbauen soll — und
+  es gibt auf der Hallig ohnehin kaum Gelegenheit, Geld auszugeben. Der Posten
+  gehört als eigene Zeile in den Kostenplan.
 - Grillkohle wird vom Seminarhaus **nicht** gestellt — gehört auf die
   Einkaufsliste der Leitung, nicht auf diese Liste.
 - Quelle der Grundliste:

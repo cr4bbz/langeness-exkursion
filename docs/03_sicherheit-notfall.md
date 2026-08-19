@@ -8,7 +8,16 @@
 - Team geschlechtergemischt
 - Nachtaufsicht: wer, wo, erreichbar wie
 - Kleingruppen in der Freizeit: Anmeldung, Mindestgröße, Handy-Erreichbarkeit,
-  feste Rückkehrzeit, definierter Bewegungsradius
+  feste Rückkehrzeit, definierter Bewegungsradius. Der Umfang ist gering — das
+  Programm ist dicht gesetzt —, die Regelung braucht es trotzdem für die
+  Randzeiten zwischen Abendessen und Nachtruhe.
+- **Dienstplan für das Team.** Ein durchgehend beplanter Tag bedeutet sonst
+  24-Stunden-Präsenz für alle Begleitpersonen, fünf Tage am Stück, ohne
+  Zuständigkeitswechsel. Wer wann Pause hat und wer die Nachtaufsicht führt,
+  wird vorab schriftlich festgelegt — nicht vor Ort ausgehandelt. Das ist keine
+  Bequemlichkeitsfrage: Aufsicht, die niemand mehr leisten kann, ist der
+  häufigste Weg, wie ein Betreuungsschlüssel auf dem Papier korrekt bleibt und
+  in der Praxis kippt. → offener Punkt 37
 
 ## Gefährdungsbeurteilung — halligspezifisch
 

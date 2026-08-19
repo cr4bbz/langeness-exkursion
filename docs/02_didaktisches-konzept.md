@@ -59,6 +59,21 @@ Das Wunschprogramm ist der Station **frühzeitig vorab** mitzuteilen. Diese
 Aufteilung gehört ausdrücklich in die Absprache — sonst kommt das
 Standardpaket.
 
+### Programmdichte
+
+Entschieden ist: Jeder Tag wird durchgehend beplant, unverplante Zeit gibt es
+entsprechend wenig. Das trägt — unter einer Bedingung.
+
+**Die eigenen Erhebungsblöcke müssen als Programm gelten, nicht als Freizeit.**
+Wer selbst eine Frage verfolgt, braucht Zeit ohne Anleitung: Transekt ablaufen,
+zählen, noch einmal zählen, sich verzählen, von vorn anfangen. Das sieht von
+außen aus wie Leerlauf und ist der eigentliche Lerninhalt. Es gehört als Block
+in den Plan, mit Anfang, Ende und Ansprechpartner — nur eben ohne Führung.
+
+Ein voller Plan aus lauter geführten Veranstaltungen wäre dagegen die
+teuerste Art, das Konzept zu verfehlen: Das Bildungsangebot der Station wird
+je Veranstaltung abgerechnet.
+
 ## Zeitliche Struktur eines Tages
 
 | Zeit | Block |
