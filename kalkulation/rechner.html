@@ -8,14 +8,15 @@
 :root { --bg:#fbfaf7; --fg:#1a1a1a; --mut:#666; --line:#e2ddd2; --card:#f4f1e9;
         --warn:#854f0b; --warnbg:#faeeda; --dang:#a32d2d; --dangbg:#fcebeb;
         --ok:#0f6e56; --okbg:#e1f5ee; --grid:#e2ddd2;
-        --c1:#185fa5; --c2:#0f6e56; }
+        --c1:#185fa5; --c2:#0f6e56; --bgOpacity:.13; }
 @media (prefers-color-scheme: dark) {
 :root { --bg:#17181a; --fg:#eceae4; --mut:#a3a099; --line:#33353a; --card:#212327;
         --warn:#fac775; --warnbg:#412402; --dang:#f09595; --dangbg:#501313;
         --ok:#9fe1cb; --okbg:#04342c; --grid:#33353a;
-        --c1:#85b7eb; --c2:#5dcaa5; } }
+        --c1:#85b7eb; --c2:#5dcaa5; --bgOpacity:.10; } }
 * { box-sizing:border-box }
-body { margin:0 auto; padding:2rem 1.25rem; background:var(--bg); color:var(--fg);
+html { background:var(--bg) }
+body { margin:0 auto; padding:2rem 1.25rem; background:transparent; color:var(--fg);
        font:400 16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; max-width:860px }
 h1 { font-size:22px; font-weight:500; margin:0 0 .25rem }
 h2 { font-size:16px; font-weight:500; margin:2rem 0 .75rem }
@@ -32,7 +33,9 @@ p.sub { color:var(--mut); font-size:14px; margin:0 0 2rem }
 label.f { font-size:13px; color:var(--mut); display:block; margin-bottom:4px }
 label.f b { color:var(--fg); font-weight:500 }
 input[type=range] { width:100%; accent-color:var(--c1) }
-.rule { width:44px; height:3px; background:var(--c1); margin:0 0 1rem }
+body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+       background:url('hintergrund.jpg') center/cover no-repeat;
+       filter:grayscale(.35); opacity:var(--bgOpacity) }
 .toggles { display:flex; gap:18px; flex-wrap:wrap; margin:1.5rem 0; font-size:13px; color:var(--mut) }
 .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin:1.5rem 0 }
 .card { background:var(--card); border-radius:8px; padding:1rem }
@@ -54,7 +57,6 @@ footer { margin-top:2.5rem; padding-top:1rem; border-top:.5px solid var(--line);
 </style>
 </head>
 <body>
-<div class="rule"></div>
 <h1>Kostenrechner — Exkursion Hallig Langeneß</h1>
 <p class="sub">Preisansätze aus <code>kostenformel.md</code>. Positionen mit Status
 <em>geschätzt</em> oder <em>offen</em> ersetzen, bevor eine Zahl in den Förderantrag geht.</p>
@@ -115,6 +117,13 @@ Belegt: Tagessatz 22/24 €, Mindestbelegung 18 (März–Oktober) bzw. 10, Kurta
 Fährgruppentarif ab 20 Personen. Geschätzt: Bahn, Verpflegung. Offen: Fähre,
 Bus, Gruppenpreis Wattführung, Versicherung. Quellen in
 <code>docs/04_logistik.md</code>.
+<br><br>
+<b style="font-weight:500">Hintergrundbild:</b> Lege ein eigenes Foto als
+<code>hintergrund.jpg</code> neben diese Datei — es wird automatisch als
+zurückgenommene Textur eingeblendet. Ohne Datei bleibt der Hintergrund
+einfarbig, es geht nichts kaputt. Bitte ein <b style="font-weight:500">eigenes
+Bild ohne erkennbare Personen</b> verwenden: fremde Fotos sind lizenzpflichtig,
+und Personenaufnahmen bräuchten eine Einwilligung nach § 22 KUG.
 </footer>
 
 <script>

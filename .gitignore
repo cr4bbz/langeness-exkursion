@@ -4,3 +4,9 @@
 teilnehmerliste*
 gesundheitsdaten*
 .DS_Store
+
+# Bilder erst nach Sichtung und Rechtepruefung
+hintergrund.jpg
+*.jpg
+*.jpeg
+*.png
