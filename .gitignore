@@ -1,0 +1,6 @@
+# Nichts Personenbezogenes ins Repo
+*.pdf
+*_ausgefuellt.*
+teilnehmerliste*
+gesundheitsdaten*
+.DS_Store

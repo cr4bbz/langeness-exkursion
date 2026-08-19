@@ -1,0 +1,17 @@
+Position,Kategorie,Einheit,Anzahl,Einzelpreis_EUR,Summe_EUR,Bemerkung
+Bahnfahrt RB6 Gruppe hin,Fahrt,Person,,,,Gruppenticket pruefen
+Bahnfahrt RB6 Gruppe zurueck,Fahrt,Person,,,,
+Bus Linie 195 hin,Fahrt,Person,,,,
+Bus Linie 195 zurueck,Fahrt,Person,,,,
+Faehre Schluettsiel-Langeness hin,Fahrt,Person,,,,Gruppenanmeldung
+Faehre Schluettsiel-Langeness zurueck,Fahrt,Person,,,,
+Unterkunft Peterswarft,Unterkunft,Person/Nacht,,,,Selbstverpflegung
+Verpflegung,Verpflegung,Person/Tag,,,,Einkauf vor Abreise
+Fachkundige Wattfuehrung,Programm,Pauschale,,,,Sicherheitsrelevant
+Material Feldarbeit,Programm,Pauschale,,,,Bestimmungsliteratur Lupen Protokollbogen
+Gruppenunfallversicherung,Versicherung,Pauschale,,,,Siehe offene Punkte Nr 6
+Reiseruecktrittsschutz,Versicherung,Pauschale,,,,Optional
+Erste-Hilfe-Ausstattung,Sicherheit,Pauschale,,,,
+Reisekosten Begleitpersonen,Personal,Person,,,,Keine BSB-Erstattung
+Puffer 10 Prozent,Puffer,Pauschale,,,,No-Show und Preisaenderungen
+GESAMT,,,,,,
