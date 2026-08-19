@@ -1,0 +1,22 @@
+Position,Kategorie,Einheit,Anzahl,Einzelpreis_EUR,Summe_EUR,Status,Bemerkung
+Unterkunft Seminarhaus Peterswarf,Unterkunft,Person/Nacht,,22.00,,belegt,Ohne USt fuer Bildungsgruppen unter 26 J. Sonst 24.00. Mindestbelegung 18 Personen Maerz bis Oktober - greift immer da Gruppe unter 18. BLOCKPOSTEN
+Kurtaxe Jugendliche,Unterkunft,Person/Tag,,0.30,,belegt,Nebensaison. Hauptsaison 01.06.-30.09. 0.70
+Kurtaxe Begleitpersonen,Unterkunft,Person/Tag,,0.60,,belegt,Nebensaison. Hauptsaison 01.06.-30.09. 1.10
+Bettwaesche Leihe,Unterkunft,Satz,,5.00,,belegt,Nur fuer Personen die keine mitbringen. Schlafsaecke nicht erlaubt
+Bahn RE 6 Hamburg-Bredstedt hin und zurueck,Fahrt,Person ohne D-Ticket,,30.00,,geschaetzt,Gruppen ab 6 Personen 50 Prozent auf SH-Tarif. Gruppenanmeldung DB Regio SH noetig. Entfaellt fuer Inhaber Deutschlandticket
+Bus Linie 195 hin und zurueck,Fahrt,Person ohne D-Ticket,,7.00,,offen,Tarif nachtragen. Gruppenanmeldung 08000 467100. Entfaellt fuer Inhaber Deutschlandticket
+Faehre Schluettsiel-Langeness hin und zurueck,Fahrt,Person,,18.20,,belegt,Kinder 6-14 Jahre 9.10. Gruppentarif 15.10 erst ab 20 Personen. DEUTSCHLANDTICKET GILT HIER NICHT
+Fahrradmiete,Fahrt,Rad/Tag,,7.00,,belegt,Kiosk Rixwarf. Wochenpauschale erfragen - groesster vermeidbarer Posten
+Verpflegung Selbstversorgung,Verpflegung,Person/Tag,,10.00,,geschaetzt,Edeka Ove Lueck Niebuell. Lieferung ab 100 EUR kostenfrei. Durch Musterspeiseplan ersetzen
+Verpflegung Anreisetag mitgebracht,Verpflegung,Pauschale,,,,offen,Erste Mahlzeit und Fruehstueck vor Abfahrt in Hamburg kaufen
+Wattfuehrung Schutzstation,Programm,Person,,5.00,,geschaetzt,Oeffentlich 8.00 Erw. und 4.00 Kind. Gruppen laut BNE-Profilbogen 3.00-6.00 als Spende. Nur Teilnehmende zaehlen
+Material Feldarbeit,Programm,Pauschale,,,,geschaetzt,Nur Verbrauchsmaterial - Binokulare Wattbibliothek und optische Geraete sind im Tagessatz enthalten
+Grillkohle,Programm,Pauschale,,,,offen,Schwenkgrill und Feuerstelle kostenlos aber ohne Kohle
+Gruppenkasse Eis und Postkarten,Programm,Jugendlicher,,4.00,,gesetzt,Ersetzt individuelles Taschengeld. Belege sammeln
+Gruppenunfallversicherung,Versicherung,Pauschale,,,,offen,BLOCKIEREND - siehe offene Punkte Nr 6
+Betriebshaftpflicht Deckung,Versicherung,Pauschale,,,,offen,BLOCKIEREND - siehe offene Punkte Nr 7
+Reiseruecktrittsschutz,Versicherung,Pauschale,,,,offen,Optional
+Erste-Hilfe-Ausstattung,Sicherheit,Pauschale,,,,geschaetzt,Kein Arzt auf der Hallig - Ausstattung entsprechend groesser
+Reisekosten Begleitpersonen,Personal,Person,,,,offen,In den Fahrtposten enthalten. Keine BSB-Erstattung
+Puffer 10 Prozent,Puffer,Pauschale,,,,gesetzt,No-Show Preisaenderungen Rueckreiseverzoegerung
+GESAMT,,,,,,,Formel und Rechenbeispiele in kostenformel.md

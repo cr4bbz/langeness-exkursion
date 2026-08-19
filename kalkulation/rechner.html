@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kostenrechner — Exkursion Hallig Langeneß</title>
+<style>
+:root { --bg:#fbfaf7; --fg:#1a1a1a; --mut:#666; --line:#e2ddd2; --card:#f4f1e9;
+        --warn:#854f0b; --warnbg:#faeeda; --dang:#a32d2d; --dangbg:#fcebeb;
+        --ok:#0f6e56; --okbg:#e1f5ee; --grid:#e2ddd2;
+        --c1:#185fa5; --c2:#0f6e56; --bgOpacity:.13; }
+@media (prefers-color-scheme: dark) {
+:root { --bg:#17181a; --fg:#eceae4; --mut:#a3a099; --line:#33353a; --card:#212327;
+        --warn:#fac775; --warnbg:#412402; --dang:#f09595; --dangbg:#501313;
+        --ok:#9fe1cb; --okbg:#04342c; --grid:#33353a;
+        --c1:#85b7eb; --c2:#5dcaa5; --bgOpacity:.10; } }
+* { box-sizing:border-box }
+html { background:var(--bg) }
+body { margin:0 auto; padding:2rem 1.25rem; background:transparent; color:var(--fg);
+       font:400 16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; max-width:860px }
+h1 { font-size:22px; font-weight:500; margin:0 0 .25rem }
+h2 { font-size:16px; font-weight:500; margin:2rem 0 .75rem }
+p.sub { color:var(--mut); font-size:14px; margin:0 0 2rem }
+.steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:14px; margin-bottom:1.5rem }
+.stepper { display:flex; align-items:center; gap:10px }
+.stepper button { width:34px; height:34px; border:.5px solid var(--mut); background:transparent;
+       color:var(--fg); border-radius:8px; font-size:18px; line-height:1; cursor:pointer }
+.stepper button:hover { background:var(--card) }
+.stepper button:disabled { opacity:.35; cursor:not-allowed }
+.stepper .v { font-size:20px; font-weight:500; min-width:2ch; text-align:center }
+.steps .n { font-size:13px; color:var(--mut); white-space:nowrap; margin-bottom:6px }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px }
+label.f { font-size:13px; color:var(--mut); display:block; margin-bottom:4px }
+label.f b { color:var(--fg); font-weight:500 }
+input[type=range] { width:100%; accent-color:var(--c1) }
+body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+       background:url('hintergrund.jpg') center/cover no-repeat;
+       filter:grayscale(.35); opacity:var(--bgOpacity) }
+.toggles { display:flex; gap:18px; flex-wrap:wrap; margin:1.5rem 0; font-size:13px; color:var(--mut) }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin:1.5rem 0 }
+.card { background:var(--card); border-radius:8px; padding:1rem }
+.card .lab { font-size:13px; color:var(--mut) }
+.card .val { font-size:24px; font-weight:500; margin-top:2px }
+.card.sm .val { font-size:18px }
+table { width:100%; font-size:13px; border-collapse:collapse; table-layout:fixed }
+td { padding:5px 0; border-bottom:.5px solid var(--line) }
+td.r { text-align:right } td.k { color:var(--mut) }
+tr.sum td { border-bottom:none; padding-top:10px; font-weight:500 }
+tr.puf td { border-bottom:none; color:var(--mut) }
+.msg { border-radius:8px; padding:8px 12px; font-size:13px; margin-bottom:6px }
+.m-warn { background:var(--warnbg); color:var(--warn) }
+.m-dang { background:var(--dangbg); color:var(--dang) }
+.m-ok   { background:var(--okbg);   color:var(--ok) }
+.legend { display:flex; gap:18px; font-size:13px; color:var(--mut); margin-bottom:8px }
+.sw { display:inline-block; width:12px; height:3px; vertical-align:middle; margin-right:6px }
+footer { margin-top:2.5rem; padding-top:1rem; border-top:.5px solid var(--line); font-size:13px; color:var(--mut) }
+</style>
+</head>
+<body>
+<h1>Kostenrechner — Exkursion Hallig Langeneß</h1>
+<p class="sub">Preisansätze aus <code>kostenformel.md</code>. Positionen mit Status
+<em>geschätzt</em> oder <em>offen</em> ersetzen, bevor eine Zahl in den Förderantrag geht.</p>
+
+<div class="steps">
+<div><div class="n">Jugendliche</div><div class="stepper"><button data-t="S" data-d="-1" aria-label="Weniger Jugendliche">−</button><span class="v" id="vS">12</span><button data-t="S" data-d="1" aria-label="Mehr Jugendliche">+</button></div></div>
+<div><div class="n">Begleitpersonen</div><div class="stepper"><button data-t="B" data-d="-1" aria-label="Weniger Begleitpersonen">−</button><span class="v" id="vB">3</span><button data-t="B" data-d="1" aria-label="Mehr Begleitpersonen">+</button></div></div>
+<div><div class="n">Nächte</div><div class="stepper"><button data-t="N" data-d="-1" aria-label="Weniger Nächte">−</button><span class="v" id="vN">5</span><button data-t="N" data-d="1" aria-label="Mehr Nächte">+</button></div></div>
+<div><div class="n">Einzelzimmer Team</div><div class="stepper"><button data-t="EZ" data-d="-1" aria-label="Weniger Einzelzimmer für Begleitpersonen">−</button><span class="v" id="vEZ">0</span><button data-t="EZ" data-d="1" aria-label="Mehr Einzelzimmer für Begleitpersonen">+</button></div></div>
+<div><div class="n">Mit Deutschlandticket</div><div class="stepper"><button data-t="DT" data-d="-1" aria-label="Weniger Personen mit Deutschlandticket">−</button><span class="v" id="vDT">0</span><button data-t="DT" data-d="1" aria-label="Mehr Personen mit Deutschlandticket">+</button></div></div>
+</div>
+<div id="rRooms"></div>
+
+<div class="cards">
+<div class="card"><div class="lab">Gesamt inkl. Puffer</div><div class="val" id="rTot">–</div></div>
+<div class="card"><div class="lab">Je Jugendlichem</div><div class="val" id="rPer">–</div></div>
+<div class="card"><div class="lab">Für leere Betten</div><div class="val" id="rEmpty">–</div></div>
+</div>
+
+<div id="rWarn"></div>
+
+<h2>Verlauf über die Zahl der Jugendlichen</h2>
+<div class="legend">
+<span><span class="sw" style="background:var(--c1)"></span>Gesamt</span>
+<span><span class="sw" style="background:var(--c2)"></span>Je Jugendlichem</span>
+<span><span class="sw" style="background:var(--mut)"></span>Mindestbelegung greift bis hier</span>
+</div>
+<div id="rChart"></div>
+
+<h2>Positionen</h2>
+<table><tbody id="rRows"></tbody></table>
+
+<h2>Grenzkosten</h2>
+<div class="cards">
+<div class="card sm"><div class="lab">+1 Jugendliche:r</div><div class="val" id="mS">–</div></div>
+<div class="card sm"><div class="lab">+1 Begleitperson</div><div class="val" id="mB">–</div></div>
+<div class="card sm"><div class="lab">+1 Nacht</div><div class="val" id="mN">–</div></div>
+</div>
+
+<h2>Preisansätze</h2>
+<div class="grid">
+<div><label class="f">Verpflegung €/Person/Tag <b id="oV">10</b></label><input type="range" id="iV" min="6" max="18" step="1" value="10"></div>
+<div><label class="f">Fahrrad €/Tag <b id="oR">7</b></label><input type="range" id="iR" min="0" max="10" step="1" value="7"></div>
+<div><label class="f">Bahn €/Person hin+zurück <b id="oT">30</b></label><input type="range" id="iT" min="10" max="70" step="2" value="30"></div>
+<div><label class="f">Fähre €/Person hin+zurück <b id="oF">18.2</b></label><input type="range" id="iF" min="8" max="30" step="0.1" value="18.2"></div>
+<div><label class="f">Wattführung €/Person <b id="oW">8</b></label><input type="range" id="iW" min="0" max="15" step="1" value="8"></div>
+<div><label class="f">Versicherung € pauschal <b id="oI">0</b></label><input type="range" id="iI" min="0" max="1500" step="50" value="0"></div>
+</div>
+<div class="toggles">
+<label><input type="checkbox" id="iUst" checked> ohne USt (22 € statt 24 €)</label>
+<label><input type="checkbox" id="iNeben"> Nebensaison Nov–Feb (Mindestbelegung 10)</label>
+<label><input type="checkbox" id="iPausch"> Fahrrad-Wochenpauschale 25 €</label>
+</div>
+
+<footer>
+Belegt: Tagessatz 22/24 €, Mindestbelegung 18 (März–Oktober) bzw. 10, Kurtaxe
+0,30/0,60 € Nebensaison, Bettwäsche 5 €, Fahrrad 7 €/Tag, Wattführung öffentlich
+8 € ab 15 Jahren, Edeka-Lieferung ab 100 € frei, Bahn-Gruppenrabatt ab 6,
+Fähre 18,20 € hin und zurück bzw. 15,10 € im Gruppentarif ab 20 Personen.
+Geschätzt: Bahn, Verpflegung. Offen: Bus, Gruppenpreis Wattführung,
+Versicherung. Quellen in <code>docs/04_logistik.md</code>.
+<br><br>
+<b style="font-weight:500">Deutschlandticket:</b> gilt bundesweit im
+Nahverkehr, also auf dem RE 6 <em>und</em> im Bus 195 — beide Posten entfallen
+für Inhaberinnen und Inhaber. <b style="font-weight:500">Auf der Fähre gilt es
+nicht</b>, das stellt die W.D.R. ausdrücklich klar. Schülerinnen und Schüler
+mit Hauptwohnsitz Hamburg erhalten es kostenlos; das frühere hvv-ProfiTicket
+ist heute ein Deutschlandticket und damit ebenfalls bundesweit gültig.
+<br><br>
+<b style="font-weight:500">Hintergrundbild:</b> Lege ein eigenes Foto als
+<code>hintergrund.jpg</code> neben diese Datei — es wird automatisch als
+zurückgenommene Textur eingeblendet. Ohne Datei bleibt der Hintergrund
+einfarbig, es geht nichts kaputt. Bitte ein <b style="font-weight:500">eigenes
+Bild ohne erkennbare Personen</b> verwenden: fremde Fotos sind lizenzpflichtig,
+und Personenaufnahmen bräuchten eine Einwilligung nach § 22 KUG.
+</footer>
+
+<script>
+(function(){
+var E=function(i){return document.getElementById(i)};
+var eur=function(n){return Math.round(n).toLocaleString('de-DE')+' €'};
+var st={S:12,B:3,N:5,EZ:0,DT:0};
+function lim(k){
+  if(k==='EZ') return [0, Math.min(2,st.B)];
+  if(k==='DT') return [0, st.S+st.B];
+  return {S:[4,26],B:[3,8],N:[1,12]}[k];
+}
+
+function rooms(){
+  var multi=[4,5,6,6,8], ez=st.EZ, freeSingles=2-ez, adultsLeft=st.B-ez, used=[], room=null;
+  if(adultsLeft>0){
+    for(var i=0;i<multi.length;i++){ if(multi[i]>=adultsLeft){ room=multi[i]; multi.splice(i,1); break; } }
+  }
+  if(ez>0) used.push(ez+'× Einzelzimmer');
+  if(room) used.push('1× '+room+'er-Zimmer für '+(adultsLeft===1?'1 Begleitperson':adultsLeft+' Begleitpersonen'));
+  var cap=multi.reduce(function(a,b){return a+b},0)+freeSingles;
+  return {ez:ez, freeSingles:freeSingles, adultsLeft:adultsLeft, room:room,
+          used:used.join(' + ')||'keins', capacity:cap, multiLeft:multi, fits:cap>=st.S};
+}
+
+function calc(S,B,N,o){
+  var P=S+B, minBel=o.neben?10:18, M=Math.max(P,minBel), t=o.ust?22:24;
+  var food=P*N*o.v;
+  var deliveries=Math.max(1,Math.ceil(N/3));
+  var perOrder=food/deliveries;
+  var fee=perOrder>=100?0:(perOrder<40?5.95:(perOrder<80?4.95:3.95));
+  var bike=o.pausch?P*Math.ceil(N/7)*25:P*N*o.r;
+  var bahn=P>=6?o.t:o.t*2;
+  var zahler=Math.max(0,P-Math.min(o.dt,P));
+  var faehre=P>=20?15.10:o.f;
+  var rows=[
+    ['Unterkunft ('+M+' × '+N+' × '+t+' €)', M*N*t],
+    ['Verpflegung', food],
+    ['Edeka-Lieferkosten ('+deliveries+'×)', fee*deliveries],
+    ['Fahrräder', bike],
+    ['Kurtaxe', (S*0.30+B*0.60)*N],
+    ['Bettwäsche', P*5],
+    ['Bahn hin und zurück — '+zahler+' zahlend'+(P>=6?', Gruppe ab 6':', kein Gruppenrabatt'), zahler*bahn],
+    ['Fähre hin und zurück'+(P>=20?' (Gruppentarif ab 20)':'')+' — Deutschlandticket gilt hier nicht', P*faehre],
+    ['Bus Linie 195 — '+zahler+' zahlend', zahler*7],
+    ['Wattführung', P*o.w],
+    ['Gruppenkasse', S*4],
+    ['Pauschalen (Erste Hilfe, Material, Grillkohle)', 150],
+    ['Versicherung', o.i]
+  ];
+  var sub=rows.reduce(function(a,x){return a+x[1]},0);
+  return {rows:rows,sub:sub,tot:sub*1.1,empty:Math.max(0,M-P)*N*t,P:P,M:M,minBel:minBel};
+}
+function opts(){
+  return {ust:E('iUst').checked,neben:E('iNeben').checked,pausch:E('iPausch').checked,
+          v:+E('iV').value,r:+E('iR').value,t:+E('iT').value,
+          f:+E('iF').value,w:+E('iW').value,i:+E('iI').value,dt:st.DT};
+}
+function warnings(r){
+  var out=[],S=st.S,B=st.B;
+  if(B>0 && S/B>6) out.push(['warn','Betreuungsschlüssel 1 : '+(S/B).toFixed(1)+' — für eine Übernachtungsfahrt auf einer Hallig knapp. Siehe offener Punkt 11.']);
+  if(r.P>31) out.push(['dang','Das Seminarhaus hat nur 31 Betten.']);
+  if(r.M>r.P) out.push(['warn','Mindestbelegung '+r.minBel+' greift: ihr zahlt für '+(r.M-r.P)+' leere Bett'+(r.M-r.P>1?'en':'')+'.']);
+  if(r.P>=20) out.push(['ok','Fährgruppentarif ab 20 Personen erreicht.']);
+  if(r.P<6) out.push(['warn','Unter 6 Personen entfällt die Bahn-Gruppenermäßigung.']);
+  var ohne=r.P-Math.min(st.DT,r.P);
+  if(st.DT===0) out.push(['warn','Noch niemand mit Deutschlandticket gerechnet. <b>Schülerinnen und Schüler mit Hauptwohnsitz Hamburg bekommen es kostenlos</b>, und das hvv-ProfiTicket ist heute ein Deutschlandticket — beides deckt RE 6 und Bus 195 vollständig. Prüfen und hochstellen: je Person rund '+eur(37)+'.']);
+  else if(ohne>0) out.push(['ok',ohne+' von '+r.P+' Personen zahlen Bahn und Bus. Jedes weitere Deutschlandticket spart rund '+eur(37)+'.']);
+  else out.push(['ok','Alle haben ein Deutschlandticket — Bahn und Bus kosten nichts. Die Fähre bleibt zu zahlen, dort gilt es nicht.']);
+  return out.map(function(x){return '<div class="msg m-'+x[0]+'">'+x[1]+'</div>'}).join('');
+}
+
+function chart(o){
+  var lo=4, hi=26, W=780, H=270, mL=62, mR=62, mT=14, mB=34;
+  var pts=[];
+  for(var s=lo;s<=hi;s++){var c=calc(s,st.B,st.N,o); pts.push({s:s,tot:c.tot,per:c.tot/s});}
+  var maxT=Math.max.apply(null,pts.map(function(p){return p.tot}));
+  var maxP=Math.max.apply(null,pts.map(function(p){return p.per}));
+  var X=function(s){return mL+(s-lo)/(hi-lo)*(W-mL-mR)};
+  var YT=function(v){return H-mB-v/maxT*(H-mT-mB)};
+  var YP=function(v){return H-mB-v/maxP*(H-mT-mB)};
+  var g='';
+  for(var i=0;i<=4;i++){
+    var y=mT+i*(H-mT-mB)/4;
+    g+='<line x1="'+mL+'" y1="'+y+'" x2="'+(W-mR)+'" y2="'+y+'" stroke="var(--grid)" stroke-width="1"/>';
+    g+='<text x="'+(mL-8)+'" y="'+(y+4)+'" text-anchor="end" font-size="11" fill="var(--mut)">'+Math.round(maxT*(1-i/4)/100)*100+'</text>';
+    g+='<text x="'+(W-mR+8)+'" y="'+(y+4)+'" font-size="11" fill="var(--mut)">'+Math.round(maxP*(1-i/4)/10)*10+'</text>';
+  }
+  var kink=(o.neben?10:18)-st.B;
+  if(kink>=lo&&kink<=hi){
+    g+='<line x1="'+X(kink)+'" y1="'+mT+'" x2="'+X(kink)+'" y2="'+(H-mB)+'" stroke="var(--mut)" stroke-width="1" stroke-dasharray="4 4"/>';
+  }
+  g+='<line x1="'+X(st.S)+'" y1="'+mT+'" x2="'+X(st.S)+'" y2="'+(H-mB)+'" stroke="var(--fg)" stroke-width="1.5" opacity=".35"/>';
+  g+='<polyline fill="none" stroke="var(--c1)" stroke-width="2.5" points="'+pts.map(function(p){return X(p.s)+','+YT(p.tot)}).join(' ')+'"/>';
+  g+='<polyline fill="none" stroke="var(--c2)" stroke-width="2.5" stroke-dasharray="6 3" points="'+pts.map(function(p){return X(p.s)+','+YP(p.per)}).join(' ')+'"/>';
+  var cur=pts[st.S-lo];
+  if(cur){
+    g+='<circle cx="'+X(cur.s)+'" cy="'+YT(cur.tot)+'" r="4.5" fill="var(--c1)"/>';
+    g+='<circle cx="'+X(cur.s)+'" cy="'+YP(cur.per)+'" r="4.5" fill="var(--c2)"/>';
+  }
+  for(var s2=lo;s2<=hi;s2++){
+    if(s2%5===0||s2===lo) g+='<text x="'+X(s2)+'" y="'+(H-mB+18)+'" text-anchor="middle" font-size="11" fill="var(--mut)">'+s2+'</text>';
+  }
+  g+='<text x="'+(W/2)+'" y="'+(H-4)+'" text-anchor="middle" font-size="11" fill="var(--mut)">Jugendliche</text>';
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto" role="img" aria-label="Gesamtkosten und Kosten je Jugendlichem in Abhängigkeit von der Zahl der Jugendlichen">'+g+'</svg>';
+}
+
+function roomBlock(){
+  var q=rooms(), m=[];
+  if(q.freeSingles>0){
+    m.push(['ok','Zimmer: '+q.used+'. <b>'+q.freeSingles+' Einzelzimmer bleib'+(q.freeSingles>1?'en':'t')+' als Reserve</b> für Jugendliche, die eines brauchen. Für die '+st.S+' Jugendlichen bleiben '+q.capacity+' Betten.']);
+  } else {
+    m.push(['warn','Zimmer: '+q.used+'. <b>Kein Einzelzimmer mehr als Reserve.</b> Braucht eine jugendliche Person ein eigenes Zimmer, geht das nur, wenn eine Begleitperson ihr Veto zurücknimmt oder ein Mehrbettzimmer einzeln belegt wird. Für die '+st.S+' Jugendlichen bleiben '+q.capacity+' Betten.']);
+  }
+  if(!q.fits) m.push(['dang','Die verbleibenden '+q.capacity+' Betten reichen für '+st.S+' Jugendliche nicht.']);
+  if(q.multiLeft.length) m.push(['ok','Für die Jugendlichen frei: '+q.multiLeft.map(function(x){return x+'er'}).join(', ')+(q.freeSingles>0?' und '+q.freeSingles+'× Einzel':'')+'. Geschlechtertrennung prüfen — das Modell rechnet sie nicht mit.']);
+  return m.map(function(x){return '<div class="msg m-'+x[0]+'">'+x[1]+'</div>'}).join('');
+}
+
+function draw(){
+  if(st.EZ>Math.min(2,st.B)) st.EZ=Math.min(2,st.B);
+  if(st.DT>st.S+st.B) st.DT=st.S+st.B;
+  var o=opts(), r=calc(st.S,st.B,st.N,o);
+  E('vS').textContent=st.S; E('vB').textContent=st.B; E('vN').textContent=st.N;
+  E('vEZ').textContent=st.EZ; E('vDT').textContent=st.DT;
+  E('rRooms').innerHTML=roomBlock();
+  E('oV').textContent=o.v; E('oR').textContent=o.r; E('oT').textContent=o.t;
+  E('oF').textContent=o.f; E('oW').textContent=o.w; E('oI').textContent=o.i;
+  E('rTot').textContent=eur(r.tot);
+  E('rPer').textContent=eur(r.tot/st.S);
+  E('rEmpty').textContent=eur(r.empty);
+  E('rWarn').innerHTML=warnings(r);
+  E('rChart').innerHTML=chart(o);
+  E('rRows').innerHTML=r.rows.map(function(x){
+    return '<tr><td class="k">'+x[0]+'</td><td class="r">'+eur(x[1])+'</td></tr>';
+  }).join('')
+  +'<tr class="sum"><td>Zwischensumme</td><td class="r">'+eur(r.sub)+'</td></tr>'
+  +'<tr class="puf"><td>Puffer 10 %</td><td class="r">'+eur(r.sub*0.1)+'</td></tr>';
+  E('mS').textContent='+ '+eur(calc(st.S+1,st.B,st.N,o).tot-r.tot);
+  E('mB').textContent='+ '+eur(calc(st.S,st.B+1,st.N,o).tot-r.tot);
+  E('mN').textContent='+ '+eur(calc(st.S,st.B,st.N+1,o).tot-r.tot);
+  document.querySelectorAll('.stepper button').forEach(function(b){
+    var k=b.dataset.t, d=+b.dataset.d, n=st[k]+d, L=lim(k);
+    b.disabled = n<L[0] || n>L[1];
+  });
+}
+document.querySelectorAll('.stepper button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var k=b.dataset.t, n=st[k]+(+b.dataset.d), L=lim(k);
+    if(n>=L[0]&&n<=L[1]){ st[k]=n; draw(); }
+  });
+});
+['iV','iR','iT','iF','iW','iI','iUst','iNeben','iPausch']
+  .forEach(function(i){E(i).addEventListener('input',draw)});
+draw();
+})();
+</script>
+</body>
+</html>
