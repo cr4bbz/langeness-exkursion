@@ -27,37 +27,57 @@ Ausdrücklich **keine** Prüfungsvorbereitung (Begründung:
 Feldtagebuch · Transekt-Poster · Foto-Bestimmungsreihe · Kurzvortrag am
 letzten Abend · Audio-Protokoll
 
-## Was das Haus mitbringt
+## Der Zuschnitt
 
-Im Seminarhaus stehen ein **Klassensatz Binokulare**, Labormaterial, Aquarien,
-Hälterbecken, Bestimmungsliteratur sowie ein Seminarraum mit Whiteboard und
-Dokumentenkamera bereit. Das trägt den Methodenteil weitgehend: Eigene Funde
-lassen sich vor Ort bestimmen und dokumentieren, Ergebnisse am letzten Abend
-präsentieren.
+Entschieden ist ein schlanker Zuschnitt — bewusst **kein** gebuchtes
+Führungspaket:
 
-Das Hausteam bietet zusätzlich ein buchbares Bildungsprogramm an — Wattführung,
-Salzwiesenführung, Vogelkundeführung, kulturgeschichtliche Führung, Vortrag,
-Rollenspiel zur Wattenmeerpolitik.
+- **einmal Wattwandern** mit fachkundiger Führung
+- **Erkundung der Hallig in eigener Führung** durch das Team
+- **Arbeit im Seminarraum** des Hauses
 
-### Die Spannung, die daraus entsteht
+Das ist die didaktisch konsequente Variante. Ein durchgebuchtes Führungspaket
+würde den propädeutischen Kern aushebeln — die Jugendlichen wären wieder
+Publikum, statt eigene Fragen zu verfolgen.
 
-Das Programm der Station ist ein **geführtes Paket**. Unser Leitprinzip ist das
-Gegenteil: nicht Wissen empfangen, sondern eine eigene Frage stellen. Ein
-vollständig durchgebuchtes Führungspaket würde den propädeutischen Kern
-aushebeln — die Jugendlichen wären wieder Publikum.
+### Was das Haus dazu beisteuert
 
-**Auflösung: Führungen als Auslöser, nicht als Programm.**
+Im **Tagessatz enthalten** sind laut Station: Unterkunft, Küche,
+**Seminarbereich**, **Wattbibliothek**, **optische Geräte** und die für die
+Gruppenarbeit notwendigen Gerätschaften.
 
-| Phase | Rolle der Station |
-| --- | --- |
-| Tag 1–2 | Führungen dicht setzen — sie erzeugen Beobachtungsanlässe und Vokabular |
-| Übergang | Leitfragen aus dem Beobachteten entwickeln, Methoden wählen |
-| Tag 3–4 | Eigene Erhebung. Das Hausteam als Ansprechpartner, nicht als Programm |
-| letzter Abend | Präsentation der Produkte |
+Damit trägt das Haus den gesamten Methodenteil, ohne dass etwas hinzugebucht
+werden muss: Klassensatz Binokulare, Labormaterial, Aquarien und Hälterbecken,
+Bestimmungsliteratur, Seminarraum mit Whiteboard und Dokumentenkamera. Funde
+bestimmen, dokumentieren, auswerten, am letzten Abend präsentieren — alles
+inklusive.
 
-Das Wunschprogramm ist der Station **frühzeitig vorab** mitzuteilen. Diese
-Aufteilung gehört ausdrücklich in die Absprache — sonst kommt das
-Standardpaket.
+Gesondert abgerechnet wird nur das **Bildungsangebot**, also die geführten
+Veranstaltungen. Bei diesem Zuschnitt ist das die eine Wattführung.
+
+### Bedingung 1: Das Watt bleibt geführt
+
+Die Wattwanderung ist der Programmteil, der **nicht** in eigener Führung
+stattfinden darf. Auflaufendes Wasser, Priele, Orientierung bei schlechter
+Sicht — das ist keine Frage von Vorsicht, sondern von Ortskenntnis.
+Begründung in `docs/03_sicherheit-notfall.md`.
+
+Alles andere liegt auf der Hallig selbst und ist in eigener Führung vertretbar:
+Salzwiese, Vogelbeobachtung vom Aussichtsturm im Osten, Warften, Halligkirche,
+Spülsaum, Deichkante.
+
+### Bedingung 2: Ortskenntnis im Team
+
+Eigene Führung setzt voraus, dass jemand die Hallig kennt — Wege, Sperrzonen im
+Nationalpark, Brutgebiete, wo man im Frühjahr nicht langgeht. Zwei Wege dorthin:
+
+- Vorabbesichtigung durch die Leitung
+- **Ausführliche Einweisung durch das Hausteam am Anreiseabend.** Die Station
+  gibt ohnehin eine Einführung, und ihr Team macht Brutvogelkartierung und
+  Spülsaum-Monitoring im Auftrag des Nationalparkamtes. Es weiß genau, wo man
+  wann nicht hingeht.
+
+→ offener Punkt 38
 
 ### Programmdichte
 
@@ -70,9 +90,9 @@ zählen, noch einmal zählen, sich verzählen, von vorn anfangen. Das sieht von
 außen aus wie Leerlauf und ist der eigentliche Lerninhalt. Es gehört als Block
 in den Plan, mit Anfang, Ende und Ansprechpartner — nur eben ohne Führung.
 
-Ein voller Plan aus lauter geführten Veranstaltungen wäre dagegen die
-teuerste Art, das Konzept zu verfehlen: Das Bildungsangebot der Station wird
-je Veranstaltung abgerechnet.
+Weil das Team die Erkundung selbst führt, liegt die gesamte Last bei den
+Begleitpersonen. Das verstärkt den Bedarf an einem Dienstplan (offener
+Punkt 37): Wer eine Führung hält, hat in diesem Block keine Aufsicht.
 
 ## Zeitliche Struktur eines Tages
 

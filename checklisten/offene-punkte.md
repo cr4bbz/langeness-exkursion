@@ -11,6 +11,7 @@ Damit nichts zweimal verhandelt wird.
 | --- | --- | --- |
 | Taschengeld | Kein individueller Beitrag. Stattdessen **Gruppenkasse aus Spendenmitteln** für ein gemeinsames Eis und Postkarten. Auf der Hallig gibt es kaum Gelegenheit, Geld auszugeben. | Julian, 19.08.2026 |
 | Programmdichte | **Jeder Tag wird durchgehend beplant**, entsprechend wenig unverplante Zeit. | Julian, 19.08.2026 |
+| Programmzuschnitt | **Einmal Wattwandern** mit fachkundiger Führung; ansonsten Erkundung der Hallig **in eigener Führung** und Arbeit im gestellten Seminarraum. Kein gebuchtes Führungspaket der Station. | Julian, 19.08.2026 |
 
 ## Blockiert alles Weitere
 
@@ -52,6 +53,9 @@ Ohne 1–5 ist kein Kostenplan und damit kein Förderantrag möglich.
 | 33 | **Ist ein Bezug des Hauses vor 18:30 möglich?** Hängt vom Gruppenwechsel ab und entscheidet über die Anreisevariante | Julian | offen |
 | 34 | Kassenführung auf der Fahrt: wer führt die Barkasse **einschließlich Gruppenkasse**, wo verwahrt, wie werden Belege gesichert | Träger | offen |
 | 37 | Dienstplan der Begleitpersonen: Wer hat wann Pause, wer hat Nachtaufsicht? Bei durchgehendem Programm sonst 24-Stunden-Präsenz für alle | Julian / Träger | offen |
+| 38 | **Ortskenntnis für die eigene Führung**: Vorabbesichtigung oder ausführliche Einweisung durch das Hausteam am Anreiseabend — Wege, Sperr- und Brutzonen | Julian | offen |
+| 39 | Umsatzsteuerbefreiung für Bildungsgruppen unter 26: Fällt die Gangway-Schule als Ergänzungsschule mit freiwilligem Angebot darunter? | Julian / Träger | offen |
+| 40 | Wattführung terminieren — gegen die Tide, nicht gegen den Wochenplan | Julian | offen |
 | 35 | Edeka Ove Lück: Rechnung statt reiner Barzahlung — für den Verwendungsnachweis gegenüber dem Spender | Julian | offen |
 | 36 | Bettwäsche: Bedarf abfragen, gebündelt bei der Station anmelden (5 EUR je Satz) | Julian | offen |
 

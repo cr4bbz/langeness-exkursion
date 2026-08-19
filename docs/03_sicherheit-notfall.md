@@ -23,7 +23,8 @@
 
 | Gefahr | Maßnahme |
 | --- | --- |
-| Watt / auflaufendes Wasser | Betreten nur mit fachkundiger Führung, Gezeitenkalender liegt aus, feste Umkehrzeit |
+| Watt / auflaufendes Wasser | Betreten **nur mit fachkundiger Führung**, Gezeitenkalender liegt aus, feste Umkehrzeit. Die eine gebuchte Wattwanderung ist der einzige Wattgang — eigene Führung ist hier ausgeschlossen |
+| Erkundung der Hallig in eigener Führung | Zulässig, weil sie auf der Hallig bleibt. Voraussetzung: Ortskenntnis im Team, Kenntnis der Sperr- und Brutzonen, feste Route und Rückkehrzeit, Gezeitenkalender auch hier dabei — siehe offener Punkt 38 |
 | Deich, Priele, Kanten | Begehungsregeln vorab, Schuhwerk in Packliste |
 | **Unbewachte Badestelle 400 m vom Haus** | Baden nur als angekündigter Programmpunkt, nie in der Freizeit; Aufsicht am Wasser namentlich zugewiesen; Zeitfenster ca. 2 h vor bis 2 h nach Hochwasser; Schwimmerlaubnis aus der Einverständniserklärung liegt vor Ort vor |
 | Fahrräder | Zustandskontrolle bei Übernahme am Anleger, Helmregelung, Streckenfreigabe. Die 7 km zwischen Anleger und Haus werden **immer geschlossen** gefahren, mit Begleitperson vorn und hinten |

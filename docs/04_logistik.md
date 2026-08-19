@@ -212,8 +212,41 @@ Mehrbettzimmer ist ein eigenes Bad angeschlossen.
 > Nur **zwei Einzelzimmer**. Bei mehr als zwei Begleitpersonen teilen sich
 > Erwachsene ein Zimmer. Gegen das Schutzkonzept prüfen (offener Punkt 28).
 
-> Der Klassensatz Binokulare relativiert den Posten „Material Feldarbeit" im
-> Kostenplan erheblich. Vor der Kalkulation abfragen, was gestellt wird.
+### Was der Tagessatz abdeckt
+
+Enthalten sind laut Station: **Unterkunft, Küche, Seminarbereich,
+Wattbibliothek, optische Geräte** und die für die Gruppenarbeit notwendigen
+Gerätschaften. Der Posten „Material Feldarbeit" im Kostenplan schrumpft damit
+auf Verbrauchsmaterial zusammen.
+
+Nicht enthalten und gesondert zu berücksichtigen: **Kurtaxe** je Person und Tag,
+Bettwäscheleihe, Grillkohle sowie das **Bildungsangebot**, also die geführten
+Veranstaltungen.
+
+> Für Gruppen der schulischen und universitären Bildung mit Personen unter 26
+> Jahren entfällt nach Angabe der Station die Umsatzsteuer. Ob die
+> Gangway-Schule als Ergänzungsschule und die Fahrt als freiwilliges Angebot
+> darunter fallen, ist **nicht selbstverständlich** — die Argumentation aus
+> `docs/01_rechtsrahmen.md` schneidet hier in beide Richtungen. → offener
+> Punkt 39
+
+## Was wir bei der Station buchen — und was nicht
+
+Der Programmzuschnitt steht: **einmal Wattwandern mit fachkundiger Führung**,
+ansonsten Erkundung der Hallig in eigener Führung und Arbeit im Seminarraum
+(`docs/02_didaktisches-konzept.md`).
+
+Das Hausteam bietet darüber hinaus Salzwiesen-, Vogelkunde- und
+kulturgeschichtliche Führungen, Vorträge und ein Rollenspiel an. Diese werden
+bewusst **nicht** gebucht. Wenn sich das ändert — etwa als Ersatzprogramm bei
+Landunter —, ist das eine Entscheidung mit Kostenfolge, keine Randnotiz.
+
+- **Wunschprogramm trotzdem frühzeitig vorab** mitteilen: Auch bei diesem
+  schlanken Zuschnitt muss die Wattführung terminiert werden, und zwar gegen
+  die Tide.
+- **Einweisung des Teams am Anreiseabend** ausdrücklich erbitten — sie ist die
+  Grundlage dafür, dass die eigene Führung verantwortbar ist (offener
+  Punkt 38).
 
 ## Verpflegung
 
@@ -267,8 +300,12 @@ Weiteres:
 ## Bargeld
 
 Auf der Hallig gibt es **keinen Bankschalter und keinen Geldautomaten**. Bar zu
-zahlen sind voraussichtlich: das Bildungsangebot der Station, die
-Edeka-Lieferungen, der Fahrradverleih, Grillkohle, Kleinausgaben.
+zahlen sind voraussichtlich: die **Wattführung**, die **Edeka-Lieferungen**,
+der Fahrradverleih, Kurtaxe, Grillkohle, Kleinausgaben. Dazu die
+**Gruppenkasse** für Eis und Postkarten (`docs/05_finanzierung.md`).
+
+Der Betrag bleibt überschaubar, weil nur eine Führung gebucht wird — der große
+Posten sind die Lebensmittel.
 
 Vor der Fahrt festlegen: Wer führt die Kasse, wo wird sie verwahrt, wie werden
 Belege gesichert. → offener Punkt 34.
