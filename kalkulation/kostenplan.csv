@@ -1,11 +1,11 @@
 Position,Kategorie,Einheit,Anzahl,Einzelpreis_EUR,Summe_EUR,Status,Bemerkung
-Unterkunft Seminarhaus Peterswarf,Unterkunft,Person/Nacht,,22.00,,belegt,Ohne USt fuer Bildungsgruppen unter 26 J. Sonst 24.00. Mindestbelegung 18 Personen Maerz bis Oktober
+Unterkunft Seminarhaus Peterswarf,Unterkunft,Person/Nacht,,22.00,,belegt,Ohne USt fuer Bildungsgruppen unter 26 J. Sonst 24.00. Mindestbelegung 18 Personen Maerz bis Oktober - greift immer da Gruppe unter 18. BLOCKPOSTEN
 Kurtaxe Jugendliche,Unterkunft,Person/Tag,,0.30,,belegt,Nebensaison. Hauptsaison 01.06.-30.09. 0.70
 Kurtaxe Begleitpersonen,Unterkunft,Person/Tag,,0.60,,belegt,Nebensaison. Hauptsaison 01.06.-30.09. 1.10
 Bettwaesche Leihe,Unterkunft,Satz,,5.00,,belegt,Nur fuer Personen die keine mitbringen. Schlafsaecke nicht erlaubt
 Bahn RE 6 Hamburg-Bredstedt hin und zurueck,Fahrt,Person,,30.00,,geschaetzt,Gruppen ab 6 Personen 50 Prozent auf SH-Tarif. Gruppenanmeldung DB Regio SH noetig
 Bus Linie 195 hin und zurueck,Fahrt,Person,,7.00,,offen,Tarif nachtragen. Gruppenanmeldung 08000 467100
-Faehre Schluettsiel-Langeness hin und zurueck,Fahrt,Person,,22.00,,offen,Tarif 2027 liegt als PDF auf faehre.de. Gruppentarif ab 20 Personen
+Faehre Schluettsiel-Langeness hin und zurueck,Fahrt,Person,,22.00,,offen,Tarif 2027 liegt als PDF auf faehre.de. Gruppentarif ab 20 Personen ausser Reichweite - Einzelfahrpreise
 Fahrradmiete,Fahrt,Rad/Tag,,7.00,,belegt,Kiosk Rixwarf. Wochenpauschale erfragen - groesster vermeidbarer Posten
 Verpflegung Selbstversorgung,Verpflegung,Person/Tag,,10.00,,geschaetzt,Edeka Ove Lueck Niebuell. Lieferung ab 100 EUR kostenfrei. Durch Musterspeiseplan ersetzen
 Verpflegung Anreisetag mitgebracht,Verpflegung,Pauschale,,,,offen,Erste Mahlzeit und Fruehstueck vor Abfahrt in Hamburg kaufen

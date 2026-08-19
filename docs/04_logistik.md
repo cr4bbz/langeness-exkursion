@@ -75,16 +75,25 @@ zugrunde: Tag 1 Ankunft und Einführung, Tag 2–5 Programm, Tag 6 Abreise.
 > **Empfehlung für Eckdatum 4: fünf Nächte.** Vier sind das Minimum, bei dem der
 > didaktische Vierschritt aus `docs/02_didaktisches-konzept.md` aufgeht.
 
-### Mindestbelegung — wirkt auf Eckdatum 1
+### Mindestbelegung — die Unterkunft ist ein Blockposten
 
 **Von März bis Oktober beträgt die Mindestbelegung 18 Personen**, in der
 Nebensaison 10. Kleinere Gruppen zahlen den Satz für 18 trotzdem.
 
-Zusammen mit dem **Fährgruppentarif ab 20 Personen** ergibt sich ein
-wirtschaftliches Fenster: Eine Gruppe von rund **18 bis 20 Personen
-einschließlich Begleitung** nutzt beide Schwellen. Darunter zahlt man für
-leere Betten, darüber steigen die Fahrtkosten linear. Das ist ein Argument für
-Eckdatum 1, kein Zwang — aber es gehört auf den Tisch, bevor die Zahl fällt.
+Die Gruppe bleibt unter 18 Personen. Damit greift die Mindestbelegung
+**immer**, und die Unterkunft wird ein fester Block, der nicht mit der
+Gruppengröße wächst — nur mit der Zahl der Nächte.
+
+Zwei Folgen:
+
+- **Jeder freie Platz bis 18 ist der billigste der Fahrt.** Eine zusätzliche
+  jugendliche Person kostet nur noch Fahrt, Verpflegung und Rad; ihr Bett ist
+  bezahlt. Herleitung und Beträge in `kalkulation/kostenformel.md`.
+- **Der Fährgruppentarif ab 20 Personen ist außer Reichweite.** Es gelten
+  Einzelfahrpreise. Die Bahn-Gruppenermäßigung ab 6 Personen greift dagegen.
+
+Die Nebensaison mit Mindestbelegung 10 beginnt erst nach Oktober — dort fehlen
+Sommerfahrplan, Fahrradverleih und Ringelgänse. Kein sinnvoller Ausweg.
 
 ### Gezeiten
 

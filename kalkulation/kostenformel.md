@@ -8,17 +8,25 @@ sobald die Eckdaten stehen.
 > `offen` gekennzeichnet. Nur `belegt` ist zitierfähig. Für den Förderantrag
 > müssen die `offen`-Positionen ersetzt sein — Punkte 41 bis 43.
 
+## Ausgangslage
+
+Die Gruppe bleibt **unter 18 Personen**, alle Teilnehmenden sind **jünger als
+26 Jahre**. Daraus folgen zwei Dinge, die das ganze Modell prägen:
+
+1. **Die Mindestbelegung von 18 Personen greift immer.** Von März bis Oktober
+   berechnet die Station mindestens 18 Personen. Die Unterkunft ist damit ein
+   **Blockposten**, der nicht mit der Gruppengröße wächst.
+2. **Der Fährgruppentarif ab 20 Personen ist außer Reichweite.** Es gelten
+   Einzelfahrpreise. Die Bahn-Gruppenermäßigung ab 6 Personen greift dagegen.
+
 ## Variablen
 
 | Symbol | Bedeutung |
 | --- | --- |
 | `S` | Anzahl Jugendliche |
 | `B` | Anzahl Begleitpersonen |
-| `P` | Gesamtpersonen, `P = S + B` |
+| `P` | Gesamtpersonen, `P = S + B`, hier stets `< 18` |
 | `N` | Anzahl Nächte |
-| `M` | Abrechnungspersonen Unterkunft, `M = max(P, 18)` |
-| `W` | Teilnehmende an der Wattführung, `W ≤ P` |
-| `L` | Anzahl geliehener Bettwäschesätze |
 
 ## Preisansätze
 
@@ -26,114 +34,146 @@ sobald die Eckdaten stehen.
 | --- | --- | --- | --- |
 | Tagessatz Seminarhaus, ohne USt | 22,00 | Person/Nacht | **belegt** — Bildungsgruppe unter 26 J., vorbehaltlich Punkt 39 |
 | Tagessatz Seminarhaus, mit 7 % USt | 24,00 | Person/Nacht | **belegt** — Rückfallvariante |
-| Kurtaxe Nebensaison, Erwachsene | 0,60 | Person/Tag | **belegt** — außerhalb 01.06.–30.09. |
-| Kurtaxe Nebensaison, Kinder | 0,30 | Person/Tag | **belegt** — Altersgrenze offen |
+| Mindestbelegung März–Oktober | 18 | Personen | **belegt** |
+| Kurtaxe Nebensaison, Jugendliche | 0,30 | Person/Tag | **belegt** — außerhalb 01.06.–30.09. |
+| Kurtaxe Nebensaison, Erwachsene | 0,60 | Person/Tag | **belegt** |
 | Bettwäsche, Leihe | 5,00 | Satz | **belegt** |
 | Fahrradmiete | 7,00 | Rad/Tag | **belegt** (Stand 2026) — Gruppenkondition offen |
 | Wattführung | 5,00 | Person | **geschätzt** — öffentlich 8,00 Erw. / 4,00 Kind; für Gruppen laut älterem BNE-Profilbogen 3,00–6,00 als Spende. Punkt 41 |
-| Bahn Hamburg–Bredstedt, hin und zurück | 30,00 | Person | **geschätzt** — Gruppen ab 6 Personen erhalten 50 % auf den SH-Tarif-Einzelpreis; Mechanik belegt, Betrag nicht |
+| Bahn Hamburg–Bredstedt, hin und zurück | 30,00 | Person | **geschätzt** — Gruppen ab 6 Personen 50 % auf den SH-Tarif-Einzelpreis; Mechanik belegt, Betrag nicht |
 | Fähre Schlüttsiel–Langeneß, hin und zurück | 22,00 | Person | **offen** — Tarif 2027 liegt als PDF auf faehre.de. Punkt 42 |
 | Bus Linie 195, hin und zurück | 7,00 | Person | **offen** — Punkt 42 |
-| Verpflegung, Selbstversorgung | 10,00 | Person/Tag | **geschätzt** — Festlandpreise, Lieferung ab 100 EUR frei |
-| Gruppenkasse | 4,00 | Jugendlicher | **gesetzt** — Eis und Postkarten |
+| Verpflegung, Selbstversorgung | 10,00 | Person/Tag | **geschätzt** |
+| Gruppenkasse | 4,00 | Jugendlicher | **gesetzt** |
 | Erste Hilfe, Material, Grillkohle | 150,00 | pauschal | **geschätzt** |
 | Versicherung | — | pauschal | **offen** — Punkte 6 und 7, blockierend |
 
 ## Die Formel
 
 ```
-Unterkunft      =  M × N × 22,00
-Verpflegung     =  P × N × 10,00
-Kurtaxe         =  (S × 0,30 + B × 0,60) × N
-Fahrräder       =  P × N × 7,00
-Bahn            =  P × 30,00
-Fähre           =  P × 22,00
-Bus             =  P ×  7,00
-Bettwäsche      =  L ×  5,00
-Wattführung     =  W ×  5,00
-Gruppenkasse    =  S ×  4,00
-Pauschalen      =        150,00
-Versicherung    =  [OFFEN]
+Unterkunft (BLOCK)  =  18 × N × 22,00   =  396,00 × N
+Verpflegung         =   P × N × 10,00
+Fahrräder           =   P × N ×  7,00
+Kurtaxe             =  (S × 0,30 + B × 0,60) × N
+Bahn                =   P × 30,00
+Fähre               =   P × 22,00
+Bus                 =   P ×  7,00
+Bettwäsche          =   P ×  5,00
+Wattführung         =   P ×  5,00
+Gruppenkasse        =   S ×  4,00
+Pauschalen          =        150,00
+Versicherung        =  [OFFEN]
 
-ZWISCHENSUMME   =  Summe der Zeilen
-PUFFER          =  ZWISCHENSUMME × 0,10
-GESAMT          =  ZWISCHENSUMME × 1,10
+GESAMT              =  Zwischensumme × 1,10   (10 % Puffer)
 ```
 
-Zusammengefasst, mit `L = P` und `W = P`:
+Zusammengefasst:
 
 ```
-GESAMT ≈ 1,10 × [ 150 + P × 64 + P × N × 39 + S × 4,30 + B × 3,00 + (M − P) × N × 22 ]
+GESAMT ≈ 1,10 × [ 150 + 396×N + P×69 + P×N×17 + S×4 + Kurtaxe ]
 ```
 
-Der letzte Term ist der **Mindestbelegungsaufschlag**. Er ist null, sobald
-`P ≥ 18`.
+Drei Blöcke, drei Verhaltensweisen:
 
-## Der Knick bei 18 Personen
+| Block | Formel | Verhalten |
+| --- | --- | --- |
+| **Unterkunft** | `396 × N` | hängt **nur** an der Dauer, nicht an der Gruppe |
+| **Kopfkosten einmalig** | `P × 69` | Bahn, Fähre, Bus, Bettwäsche, Wattführung |
+| **Kopfkosten je Nacht** | `P × N × 17` | Verpflegung und Fahrrad |
 
-Von März bis Oktober berechnet die Station **mindestens 18 Personen**. Darunter
-zahlt man für leere Betten. Das erzeugt einen Sprung in den Grenzkosten:
+## Die zentrale Konsequenz: leere Betten
 
-| Situation | Was eine zusätzliche jugendliche Person kostet |
-| --- | --- |
-| Gruppe noch unter 18 Personen | **rund 175 EUR** — Unterkunft ist bereits bezahlt |
-| Gruppe ab 18 Personen | **rund 295 EUR** — Unterkunft kommt hinzu |
+Weil die Station 18 Personen berechnet, zahlt ihr für jeden nicht besetzten
+Platz mit:
 
-*(bei `N = 5`, inklusive Puffer)*
+```
+Kosten leerer Betten = (18 − P) × N × 22,00
+```
 
-**Praktische Folge:** Solange die Gruppe unter 18 Personen liegt, ist jeder
-weitere Platz vergleichsweise billig. Wer die Fahrt für möglichst viele öffnen
-will, tut das hier am günstigsten. Ab 20 Personen greift zusätzlich der
-Fährgruppentarif.
+Bei fünf Nächten:
+
+| Gruppengröße `P` | Leere Betten | Dafür gezahlt |
+| ---: | ---: | ---: |
+| 13 | 5 | **550 EUR** |
+| 15 | 3 | **330 EUR** |
+| 17 | 1 | **110 EUR** |
+
+**Jeder zusätzliche Platz bis 18 ist der billigste der ganzen Fahrt.** Eine
+weitere jugendliche Person kostet — bei `N = 5`, inklusive Puffer — rund
+**175 EUR**, weil ihr Bett längst bezahlt ist. Erst die neunzehnte Person würde
+wieder rund 295 EUR kosten.
+
+Wenn also die Frage aufkommt, ob noch jemand mitkann: Ja, und zwar günstiger
+als alle davor.
+
+## Was eine zusätzliche Nacht kostet
+
+```
+je Nacht = 1,10 × [ 396 + P × 17 + Kurtaxe je Tag ]
+```
+
+Bei `P = 15` sind das rund **720 EUR pro Nacht** — davon 396 EUR Unterkunft,
+unabhängig davon, wie viele mitfahren. Die Dauer ist damit der stärkste
+Kostenhebel, den ihr habt, deutlich stärker als die Gruppengröße.
 
 ## Rechenbeispiele
 
-Alle mit `N = 5` Nächten, Nebensaison, Bettwäsche für alle geliehen, alle bis
-auf zwei gehen ins Watt. **Ohne Versicherung.**
+`N = 5` Nächte, Nebensaison-Kurtaxe, Bettwäsche für alle geliehen, alle gehen
+ins Watt. **Ohne Versicherung.**
 
-| | S = 12, B = 3 | S = 14, B = 4 | S = 16, B = 4 |
+| | S = 10, B = 3 | S = 12, B = 3 | S = 13, B = 4 |
 | --- | ---: | ---: | ---: |
-| Personen `P` | 15 | 18 | 20 |
-| Abrechnung Unterkunft `M` | **18** | 18 | 20 |
-| Unterkunft | 1.980 | 1.980 | 2.200 |
-| Verpflegung | 750 | 900 | 1.000 |
-| Kurtaxe | 27 | 33 | 36 |
-| Fahrräder | 525 | 630 | 700 |
-| Bahn | 450 | 540 | 600 |
-| Fähre | 330 | 396 | 440 |
-| Bus | 105 | 126 | 140 |
-| Bettwäsche | 75 | 90 | 100 |
-| Wattführung | 65 | 80 | 90 |
-| Gruppenkasse | 48 | 56 | 64 |
+| Personen `P` | 13 | 15 | 17 |
+| Unterkunft (Block für 18) | 1.980 | 1.980 | 1.980 |
+| *davon leere Betten* | *550* | *330* | *110* |
+| Verpflegung | 650 | 750 | 850 |
+| Fahrräder | 455 | 525 | 595 |
+| Kurtaxe | 24 | 27 | 32 |
+| Bahn | 390 | 450 | 510 |
+| Fähre | 286 | 330 | 374 |
+| Bus | 91 | 105 | 119 |
+| Bettwäsche | 65 | 75 | 85 |
+| Wattführung | 65 | 75 | 85 |
+| Gruppenkasse | 40 | 48 | 52 |
 | Pauschalen | 150 | 150 | 150 |
-| **Zwischensumme** | **4.505** | **4.981** | **5.520** |
-| Puffer 10 % | 451 | 498 | 552 |
-| **Gesamt** | **≈ 4.956** | **≈ 5.479** | **≈ 6.072** |
-| **je Jugendlichem** | **413** | **391** | **380** |
+| **Zwischensumme** | **4.196** | **4.515** | **4.832** |
+| Puffer 10 % | 420 | 452 | 483 |
+| **Gesamt** | **≈ 4.616** | **≈ 4.967** | **≈ 5.315** |
+| **je Jugendlichem** | **462** | **414** | **409** |
 
-Die Zahl, die im Antrag steht, ist **Gesamt**. Die Zahl, die im Gespräch
-überzeugt, ist **je Jugendlichem** — sie sinkt mit der Gruppengröße, weil die
-Mindestbelegung sich verteilt.
+Die Zahl für den Antrag ist **Gesamt**. Die Zahl, die im Gespräch überzeugt,
+ist **je Jugendlichem** — und sie fällt deutlich, je voller die Gruppe wird.
+
+## Der Ausweg, der keiner ist
+
+In der **Nebensaison** beträgt die Mindestbelegung nur 10 Personen. Das würde
+bei `P = 13` und `N = 5` rund 330 EUR sparen.
+
+Die Nebensaison beginnt aber erst **nach Oktober**. Ein Termin dort bedeutet:
+Winterfahrplan mit weniger Verbindungen, Fahrradverleih geschlossen — der Kiosk
+Rixwarf hat von Ostern bis in die Herbstferien auf —, Landunter-Hauptsaison,
+und keine Ringelgänse. Für 330 EUR gibt man damit den Kern der Exkursion auf.
+
+**Empfehlung: Mindestbelegung akzeptieren, stattdessen die Gruppe füllen.**
 
 ## Zwei Posten, die überraschen
 
-**Die Fahrräder.** Bei 7 EUR pro Rad und Tag kosten sie über fünf Tage rund
-**700 EUR** — mehr als die Fähre und in der Größenordnung der Bahnfahrt. Sie
-sind kein Nebenposten, sondern Position drei. Eine **Wochenpauschale** beim
-Kiosk Rixwarf zu erfragen, ist die wirksamste Einzelmaßnahme in dieser
-Kalkulation. → Punkt 27
+**Die Fahrräder.** Bei 7 EUR pro Rad und Tag über fünf Tage rund **525 bis
+595 EUR** — mehr als die Fähre und in der Größenordnung der Bahnfahrt.
+Position drei der Kalkulation. Eine **Wochenpauschale** beim Kiosk Rixwarf zu
+erfragen, ist die wirksamste Einzelmaßnahme in dieser Aufstellung. → Punkt 27
 
-**Die Mindestbelegung.** Bei 15 Personen zahlt man rund 660 EUR für Betten, in
-denen niemand schläft. Das ist kein Fehler im Angebot — es ist der Grund, warum
-sich die Gruppe lohnt, größer zu denken.
+**Der Blockposten Unterkunft.** Er macht bei diesen Gruppengrößen rund
+**40 Prozent** der Gesamtkosten aus und reagiert weder auf die Gruppengröße
+noch auf Verhandlung — nur auf die Zahl der Nächte.
 
 ## Was noch fehlt
 
 1. **Versicherung** (Punkte 6, 7) — blockiert den Antrag, nicht nur die Zahl
 2. **Fährtarif und Bustarif** (Punkt 42)
 3. **Preis der Wattführung für Gruppen** (Punkt 41)
-4. **Bestätigung der Umsatzsteuerbefreiung** (Punkt 39) — Differenz 2,00 EUR
-   je Person und Nacht, bei 18 Personen und 5 Nächten also 180 EUR
+4. **Bestätigung der Umsatzsteuerbefreiung** (Punkt 39) — 2,00 EUR je Person
+   und Nacht Differenz, auf den 18er-Block bei 5 Nächten also **180 EUR**
 5. **Gruppenkondition Fahrräder** (Punkt 27)
 6. Verpflegungssatz durch einen echten Musterspeiseplan ersetzen
 
@@ -143,3 +183,7 @@ Lions-Clubs fördern **konkrete Posten, nicht Betrieb**
 (`docs/05_finanzierung.md`). Diese Struktur eignet sich dafür: Jede Zeile ist
 einzeln benennbar und einzeln förderbar. Die Versicherung ausdrücklich
 ausweisen — das wirkt seriös und ist hier tatsächlich der kritische Posten.
+
+Die Unterkunft als Blockposten lässt sich gut erzählen: Ein fester Betrag
+ermöglicht die Fahrt überhaupt, jeder weitere Platz kostet dann nur noch einen
+Bruchteil. Das ist ein Argument für eine Zusage, die den Block trägt.

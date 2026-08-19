@@ -14,6 +14,7 @@ Damit nichts zweimal verhandelt wird.
 | Programmzuschnitt | **Einmal Wattwandern** mit fachkundiger Führung; ansonsten Erkundung der Hallig **in eigener Führung** und Arbeit im gestellten Seminarraum. Kein gebuchtes Führungspaket der Station. | Julian, 19.08.2026 |
 | Wattwanderung | **Kurze Strecke, Teilnahme freiwillig.** Für Nicht-Teilnehmende wird Aufsicht am Haus gestellt, auch bei einer einzigen Person. | Julian, 19.08.2026 |
 | Ortskenntnis (vormals Punkt 38) | **Erledigt.** Die Leitung war mit der Universität auf Langeneß und begeht das norddeutsche Wattenmeer jährlich. Rest: aktuelle Sperr- und Brutzonen beim Hausteam abfragen. | Julian, 19.08.2026 |
+| Gruppengröße | **Unter 18 Personen** insgesamt; alle Teilnehmenden **unter 26 Jahren**. | Julian, 19.08.2026 |
 
 ## Blockiert alles Weitere
 
@@ -32,7 +33,7 @@ Ohne 1–5 ist kein Kostenplan und damit kein Förderantrag möglich.
 
 | Eckdatum | Befund |
 | --- | --- |
-| 1 Anzahl | Mindestbelegung des Hauses **18 Personen** (März–Oktober); Fährgruppentarif **ab 20**. Wirtschaftliches Fenster: 18–20 Personen inklusive Begleitung |
+| 1 Anzahl | Gruppe bleibt **unter 18 Personen** — damit greift die Mindestbelegung von 18 immer, die Unterkunft ist ein Blockposten. Jeder freie Platz bis 18 kostet nur noch rund 175 EUR und ist der billigste der Fahrt. Fährgruppentarif ab 20 außer Reichweite |
 | 4 Dauer | **Fünf Nächte** — entspricht dem Programmvorschlag der Station und dem, was der didaktische Vierschritt braucht |
 | 5 Zeitraum | **Ab Ende März**: Sommerfahrplan, außerhalb der Landunter-Hauptsaison, Rastzeit von rund 15.000 Ringelgänsen, Fahrradverleih ab Ostern geöffnet |
 
