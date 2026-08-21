@@ -25,6 +25,13 @@
 | --- | --- |
 | Watt / auflaufendes Wasser | Betreten **nur mit fachkundiger Führung**, kurze Strecke, Gezeitenkalender liegt aus, feste Umkehrzeit. Die eine gebuchte Wattwanderung ist der einzige Wattgang |
 | Erkundung der Hallig in eigener Führung | Zulässig, weil sie auf der Hallig bleibt. Ortskenntnis der Leitung ist gegeben; aktuelle Sperr- und Brutzonen beim Hausteam abfragen. Feste Route und Rückkehrzeit |
+| Deich, Priele, Kanten | Begehungsregeln vorab, Schuhwerk in Packliste |
+| **Unbewachte Badestelle 400 m vom Haus** | Baden nur als angekündigter Programmpunkt, nie in der Freizeit; Aufsicht am Wasser namentlich zugewiesen; Zeitfenster ca. 2 h vor bis 2 h nach Hochwasser; Schwimmerlaubnis aus der Einverständniserklärung liegt vor Ort vor |
+| Fahrräder | Zustandskontrolle bei Übernahme am Anleger, Helmregelung, Streckenfreigabe. Die 7 km zwischen Anleger und Haus werden **immer geschlossen** gefahren, mit Begleitperson vorn und hinten |
+| Fahrt bei Dunkelheit | Grundsätzlich nicht. Ist sie unvermeidbar, wird der Personentransport gebucht — siehe `docs/04_logistik.md`, Fallback 18:00-Fähre |
+| Wetterumschwung / Landunter | Abbruchkriterien vorab definiert, wer entscheidet — siehe unten |
+| Kochen | § 43 IfSG, Verhalten in der Küche |
+| Medizinischer Notfall | siehe Notfallkette |
 
 ### Die Wattwanderung ist freiwillig
 
@@ -40,13 +47,6 @@ umkehren muss.
 
 Das gehört in den Dienstplan (offener Punkt 37) und in den Betreuungsschlüssel
 (offener Punkt 11) — es ist der Tag, der die Untergrenze setzt.
-| Deich, Priele, Kanten | Begehungsregeln vorab, Schuhwerk in Packliste |
-| **Unbewachte Badestelle 400 m vom Haus** | Baden nur als angekündigter Programmpunkt, nie in der Freizeit; Aufsicht am Wasser namentlich zugewiesen; Zeitfenster ca. 2 h vor bis 2 h nach Hochwasser; Schwimmerlaubnis aus der Einverständniserklärung liegt vor Ort vor |
-| Fahrräder | Zustandskontrolle bei Übernahme am Anleger, Helmregelung, Streckenfreigabe. Die 7 km zwischen Anleger und Haus werden **immer geschlossen** gefahren, mit Begleitperson vorn und hinten |
-| Fahrt bei Dunkelheit | Grundsätzlich nicht. Ist sie unvermeidbar, wird der Personentransport gebucht — siehe `docs/04_logistik.md`, Fallback 18:00-Fähre |
-| Wetterumschwung / Landunter | Abbruchkriterien vorab definiert, wer entscheidet — siehe unten |
-| Kochen | § 43 IfSG, Verhalten in der Küche |
-| Medizinischer Notfall | siehe Notfallkette |
 
 **Zu klären:** Stellt der Verleih Helme? Erfahrungsgemäß nicht. Dann sind sie
 mitzubringen oder es braucht eine begründete Regelung — eine Helmpflicht, die
@@ -148,7 +148,7 @@ Seminarhaus gibt es WLAN. Die Erreichbarkeit nach außen ist kein Engpass.
 
 ## Notfallkette
 
-1. Erstversorgung durch Ersthelfer:in im Team — **benannt:** `[NAME]`
+1. Erstversorgung durch Ersthelfer:in im Team — **benannt:** `[NAME_ERSTHELFER]` (offener Punkt 47)
 2. Bei ernster Lage sofort **112**. Rettung auf der Hallig braucht Zeit;
    Anfahrt und Verlegung — Rettungshubschrauber, Seenotrettung — vorab klären
 3. Parallel **Gemeindepflegestation Hilligenley** verständigen

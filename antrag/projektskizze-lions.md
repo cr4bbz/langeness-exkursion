@@ -48,7 +48,7 @@ Versicherung ausdrücklich ausweisen — das wirkt seriös.]
 
 ## 6. Kontakt
 
-Julian Voigt, Exkursionsleitung — [E-MAIL], [TELEFON]
+Julian Voigt, Exkursionsleitung — [E-MAIL], [TELEFON_LEITUNG]
 
 ---
 

@@ -16,13 +16,16 @@ Rechtsvorgaben — außer wo eine Norm genannt ist.
 - Förderzusage liegt vor → **erst jetzt** Verträge zeichnen
 - Versicherungsfragen schriftlich geklärt
 - Führungszeugnisse angefordert
-- Ausschreibung an die Jugendlichen, Anmeldefrist gesetzt
+- Ausschreibung an die Jugendlichen (`vorlagen/ausschreibung-jugendliche.md`),
+  Anmeldefrist gesetzt, Auswahlkriterien vorher beschlossen (Punkt 15)
 
 ## T minus 3 Monate
 
-- Teilnehmendenliste steht, Warteliste geführt
-- Infoblatt und Einverständniserklärung versandt
-- Elternabend terminiert
+- Teilnehmendenliste steht, Warteliste geführt; Absagen **begründet**
+- Elternabend terminiert — Termin und Ort stehen im Infoblatt und müssen
+  deshalb **vor** dessen Versand feststehen (Punkt 48)
+- Infoblatt, Teilnahmebedingungen, Einverständniserklärung und
+  Gesundheitsbogen **gemeinsam** versandt (Reihenfolge: `vorlagen/README.md`)
 
 ## T minus 6 Wochen
 
@@ -41,6 +44,8 @@ Rechtsvorgaben — außer wo eine Norm genannt ist.
 - Vorbereitungseinheit mit den Jugendlichen: Leitfragen entwickeln
 - Packlisten verteilt
 - Notfallmappe zusammengestellt
+- **Notfallkarte gedruckt und laminiert**, eine je Begleitperson — erst nachdem
+  alle Nummern einzeln angerufen und bestätigt wurden (Punkt 46)
 - Gefährdungsbeurteilung final, Abbruchkriterien festgelegt
 
 ## T minus 3 Tage

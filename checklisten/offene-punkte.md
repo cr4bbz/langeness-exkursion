@@ -74,10 +74,13 @@ Ohne 1–5 ist kein Kostenplan und damit kein Förderantrag möglich.
 | --- | --- | --- | --- |
 | 13 | Teilnahmebedingungen AGB-fest formuliert | Julian + Leitung | offen |
 | 14 | Gesundheitsbogen datenschutzkonform, Löschfrist definiert | Julian | offen |
-| 15 | Auswahlkriterien bei Überzeichnung, schriftlich | Julian + Leitung | offen |
+| 15 | Auswahlkriterien bei Überzeichnung, schriftlich | Julian + Leitung | **Entwurf** in `vorlagen/ausschreibung-jugendliche.md` — Beschluss offen |
 | 16 | § 43 IfSG: Umfang der Belehrungspflicht geklärt | Träger | offen |
 | 17 | Schutzkonzept beschlossen | Träger | offen |
 | 18 | Angebot für Nicht-Teilnehmende während der Fahrtzeit | Schule | offen |
+| 46 | **Notfallnummern beschaffen und einzeln anrufen**: Gemeindepflegestation Hilligenley, Hausteam Peterswarf, W.D.R.-Betriebslage, Träger-Rufbereitschaft. Erst danach geht `vorlagen/notfallkarte.md` in Druck | Julian | offen |
+| 47 | Ersthelfer:in im Team **namentlich** benennen; aktuelle Bescheinigung zu den Akten | Träger | offen |
+| 48 | Elternabend: Termin und Ort festlegen — beides steht im Infoblatt und blockiert dessen Versand | Julian + Schule | offen |
 
 ## Zu prüfen
 
